@@ -1,0 +1,98 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* WePlay Theme Tokens */
+:root {
+  /* Light Mode Palette */
+  --wp-ivory: #F6F7EB;
+  --wp-terracotta: #E94F37;
+  --wp-gunmetal: #393E41;
+  --wp-willow: #87C38F;
+  --wp-steel-blue: #6D9DC5;
+
+  /* Semantic Surface & Text Tokens (Light) */
+  --wp-bg-canvas: #F6F7EB;
+  --wp-bg-surface: #FFFFFF;
+  --wp-bg-subtle: #ECEEE0;
+  --wp-text-primary: #393E41;
+  --wp-text-secondary: #5B6166;
+  --wp-accent: #E94F37;
+  --wp-accent-hover: #D4412B;
+  --wp-accent-ink: #FFFFFF;
+  --wp-ticker: #E94F37;
+  --wp-positive: #87C38F;
+  --wp-positive-ink: #224B29;
+  --wp-positive-bg: rgba(135, 195, 143, 0.22);
+  --wp-info: #6D9DC5;
+  --wp-info-ink: #1F4968;
+  --wp-info-bg: rgba(109, 157, 197, 0.18);
+  --wp-border: rgba(57, 62, 65, 0.12);
+  --wp-border-strong: rgba(57, 62, 65, 0.22);
+}
+
+.dark {
+  /* Dark Mode Palette */
+  --wp-graphite: #373737;
+  --wp-terracotta-clay: #B26E63;
+  --wp-pacific-cyan: #068D9D;
+  --wp-willow: #87C38F;
+  --wp-steel-blue: #6D9DC5;
+
+  /* Semantic Surface & Text Tokens (Dark) */
+  --wp-bg-canvas: #373737;
+  --wp-bg-surface: #2E2E2E;
+  --wp-bg-subtle: #424242;
+  --wp-text-primary: #F6F7EB;
+  --wp-text-secondary: #C8C9BE;
+  --wp-accent: #B26E63;
+  --wp-accent-hover: #C07B70;
+  --wp-accent-ink: #FFFFFF;
+  --wp-ticker: #068D9D;
+  --wp-positive: #87C38F;
+  --wp-positive-ink: #C5E8CA;
+  --wp-positive-bg: rgba(135, 195, 143, 0.16);
+  --wp-info: #6D9DC5;
+  --wp-info-ink: #BDD8EE;
+  --wp-info-bg: rgba(109, 157, 197, 0.18);
+  --wp-border: rgba(246, 247, 235, 0.12);
+  --wp-border-strong: rgba(246, 247, 235, 0.24);
+}
+
+@layer base {
+  html {
+    font-family: 'DM Sans', system-ui, -apple-system, sans-serif;
+    background-color: var(--wp-bg-canvas);
+    color: var(--wp-text-primary);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: 'Plus Jakarta Sans', system-ui, sans-serif;
+    text-wrap: balance;
+  }
+
+  code, pre, .font-mono {
+    font-family: 'JetBrains Mono', ui-monospace, monospace;
+  }
+
+  .dark body {
+    letter-spacing: 0.01em;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@media print {
+  body {
+    background: #FFFFFF !important;
+    color: #1E2022 !important;
+  }
+}

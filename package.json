@@ -1,5 +1,5 @@
 {
-  "name": "react-example",
+  "name": "weplay",
   "private": true,
   "version": "0.0.0",
   "type": "module",
@@ -13,7 +13,6 @@
     "test": "tsx --test src/shared/pricing.test.ts src/shared/auxTimer.test.ts src/shared/audioSpectrum.test.ts src/server/persistenceAuth.test.ts src/server/realtimeQueue.test.ts src/server/pricingLedger.test.ts src/server/spotifyHost.test.ts src/server/dedicationsPromos.test.ts src/server/demoSandbox.test.ts"
   },
   "dependencies": {
-    "@google/genai": "^2.4.0",
     "@tailwindcss/vite": "^4.3.3",
     "@types/better-sqlite3": "^9.6.0",
     "@types/cookie-parser": "^1.4.10",

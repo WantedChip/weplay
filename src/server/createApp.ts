@@ -1127,7 +1127,7 @@ export function createApiApp({ globalDb, roomManager, fetchImpl = fetch }: ApiAp
     res.json({ url, redirectUri });
   });
 
-  // Callback handler registered with and without trailing slash per AI Studio OAuth rules
+  // Register callback with and without trailing slash to handle varying OAuth redirect configurations
   app.get([SPOTIFY_CALLBACK_PATH, `${SPOTIFY_CALLBACK_PATH}/`], async (req, res) => {
     const error = typeof req.query['error'] === 'string' ? req.query['error'] : undefined;
     const code = typeof req.query['code'] === 'string' ? req.query['code'] : undefined;

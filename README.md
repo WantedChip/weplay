@@ -1,20 +1,37 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# WePlay — The Social Jukebox
 
-# Run and deploy your AI Studio app
+QR-activated venue jukebox with Music Stock Exchange dynamic pricing, Aux Wars bidding, live table billing, Spotify Host playback (with a built-in procedural Web Audio fallback), and big-screen TV sync.
 
-This contains everything you need to run your app locally.
+## Prerequisites
 
-View your app in AI Studio: https://ai.studio/apps/6a159c83-0cf2-4e03-b15e-9f10be51b533
+- Node.js (v20+ recommended)
+- npm
 
-## Run Locally
-
-**Prerequisites:**  Node.js
-
+## Getting Started
 
 1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+   ```bash
+   npm install
+   ```
+2. Copy `.env.example` to `.env` and configure any optional environment variables (`APP_URL`, `WEPLAY_ADMIN_PASSWORD`, `SPOTIFY_CLIENT_ID`, `SPOTIFY_CLIENT_SECRET`, `TOKEN_ENCRYPTION_KEY`).
+3. Start the development server:
+   ```bash
+   npm run dev
+   ```
+
+## Scripts
+
+- `npm run dev` — Run Express + Vite middleware + WebSocket server via `tsx`
+- `npm run build` — Build client assets with Vite into `dist/`
+- `npm start` — Serve production build (`NODE_ENV=production`)
+- `npm run lint` — Typecheck with `tsc --noEmit`
+- `npm test` — Run all unit and integration test suites
+
+## Key Routes
+
+- `/` — Venue overview (`the-brew-room`)
+- `/:venueSlug/t/:tableCode` — Guest table session & queue bidding
+- `/admin/:venueSlug` — Venue admin console
+- `/host/:venueSlug` — Host audio player (Spotify Web Playback SDK + procedural Web Audio engine)
+- `/tv/:venueSlug` (or `/screen/:venueSlug`) — Big-screen TV display & spectrum visualizer
+- `/demo` — Interactive Rush Hour sandbox showcase

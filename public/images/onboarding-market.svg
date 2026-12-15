@@ -1,0 +1,191 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Market growth chart with ₹42 badge">
+            <defs>
+              <!-- Matte smoked-glass card surface -->
+              <linearGradient id="mkt-card-bg" x1="56" y1="128" x2="454" y2="420" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#2e343b"/>
+                <stop offset="45%" stop-color="#22272d"/>
+                <stop offset="100%" stop-color="#181e24"/>
+              </linearGradient>
+
+              <!-- Subtle top-left glass reflection sweep -->
+              <linearGradient id="mkt-glass-sheen" x1="65" y1="125" x2="290" y2="320" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.09"/>
+                <stop offset="45%" stop-color="#ffffff" stop-opacity="0.02"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Warm coral ambient bounce light on left interior -->
+              <radialGradient id="mkt-coral-bounce" cx="0%" cy="55%" r="48%">
+                <stop offset="0%" stop-color="#e37652" stop-opacity="0.16"/>
+                <stop offset="100%" stop-color="#e37652" stop-opacity="0"/>
+              </radialGradient>
+
+              <!-- Cool cyan ambient bounce light on right/chart interior -->
+              <radialGradient id="mkt-cyan-bounce" cx="76%" cy="52%" r="55%">
+                <stop offset="0%" stop-color="#14c5e8" stop-opacity="0.18"/>
+                <stop offset="60%" stop-color="#0ea5c6" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="#0ea5c6" stop-opacity="0"/>
+              </radialGradient>
+
+              <!-- Gradient area glow underneath chart line -->
+              <linearGradient id="mkt-area-fill" x1="256" y1="185" x2="256" y2="380" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#19d1f2" stop-opacity="0.22"/>
+                <stop offset="65%" stop-color="#0ea8c7" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="#0ea8c7" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Coral to Cyan metallic frame border -->
+              <linearGradient id="mkt-border-grad" x1="55" y1="260" x2="455" y2="260" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ec835d"/>
+                <stop offset="22%" stop-color="#d87a58"/>
+                <stop offset="52%" stop-color="#80979e"/>
+                <stop offset="80%" stop-color="#22b2cc"/>
+                <stop offset="100%" stop-color="#19cef0"/>
+              </linearGradient>
+
+              <!-- Inner bevel highlight gradient -->
+              <linearGradient id="mkt-inner-bevel" x1="56" y1="128" x2="454" y2="420" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.22"/>
+                <stop offset="50%" stop-color="#ffffff" stop-opacity="0.05"/>
+                <stop offset="100%" stop-color="#6ce8ff" stop-opacity="0.18"/>
+              </linearGradient>
+
+              <!-- 3D Glossy speech bubble cyan gradient -->
+              <linearGradient id="mkt-bubble-grad" x1="400" y1="74" x2="400" y2="165" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#29d2ee"/>
+                <stop offset="45%" stop-color="#14b4d1"/>
+                <stop offset="100%" stop-color="#098ca6"/>
+              </linearGradient>
+
+              <!-- Bubble top specular rim -->
+              <linearGradient id="mkt-bubble-rim" x1="400" y1="76" x2="400" y2="115" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0.55"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Sparkle coral gradient -->
+              <linearGradient id="mkt-sparkle-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#f29572"/>
+                <stop offset="100%" stop-color="#d56540"/>
+              </linearGradient>
+
+              <!-- Clip path for card interior -->
+              <clipPath id="mkt-card-clip">
+                <rect x="59" y="131" width="392" height="286" rx="25"/>
+              </clipPath>
+
+              <!-- Wide soft neon bloom -->
+              <filter id="mkt-glow-wide" x="-30%" y="-30%" width="160%" height="160%">
+                <feGaussianBlur stdDeviation="13"/>
+              </filter>
+
+              <!-- Tight luminous neon halo -->
+              <filter id="mkt-glow-tight" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="4"/>
+              </filter>
+
+              <!-- Card outer elevation shadow -->
+              <filter id="mkt-card-shadow" x="-12%" y="-12%" width="128%" height="132%">
+                <feDropShadow dx="0" dy="14" stdDeviation="14" flood-color="#000000" flood-opacity="0.55"/>
+              </filter>
+
+              <!-- Bubble elevation shadow -->
+              <filter id="mkt-bubble-shadow" x="-20%" y="-20%" width="140%" height="155%">
+                <feDropShadow dx="-2" dy="9" stdDeviation="8" flood-color="#000000" flood-opacity="0.48"/>
+              </filter>
+
+              <!-- Crisp text depth shadow -->
+              <filter id="mkt-text-shadow" x="-10%" y="-10%" width="120%" height="130%">
+                <feDropShadow dx="0" dy="1.8" stdDeviation="1.2" flood-color="#054e5e" flood-opacity="0.55"/>
+              </filter>
+            </defs>
+
+            <!-- Top-left coral burst dashes with warm rim -->
+            <g stroke="url(#mkt-sparkle-grad)" stroke-width="5.2" stroke-linecap="round">
+              <line x1="42" y1="108" x2="47" y2="124"/>
+              <line x1="12" y1="116" x2="32" y2="133"/>
+              <line x1="8" y1="147" x2="26" y2="150"/>
+            </g>
+
+            <!-- Bottom-right coral burst dashes -->
+            <g stroke="url(#mkt-sparkle-grad)" stroke-width="5.2" stroke-linecap="round">
+              <line x1="487" y1="389" x2="504" y2="392"/>
+              <line x1="480" y1="406" x2="499" y2="424"/>
+              <line x1="466" y1="414" x2="471" y2="432"/>
+            </g>
+
+            <!-- Tilted Smoked-Glass Tablet / Chart Card -->
+            <g transform="rotate(-5.2 256 274)" filter="url(#mkt-card-shadow)">
+              <!-- Card body -->
+              <rect x="56" y="128" width="398" height="292" rx="28" fill="url(#mkt-card-bg)"/>
+
+              <!-- Interior lighting, glass sheen, grid & neon chart -->
+              <g clip-path="url(#mkt-card-clip)">
+                <!-- Ambient edge bounce lights -->
+                <rect x="56" y="128" width="398" height="292" fill="url(#mkt-coral-bounce)"/>
+                <rect x="56" y="128" width="398" height="292" fill="url(#mkt-cyan-bounce)"/>
+
+                <!-- Diagonal glass reflection -->
+                <path d="M56 128 L335 128 L165 420 L56 420 Z" fill="url(#mkt-glass-sheen)"/>
+
+                <!-- 5 Subtle horizontal grid lines -->
+                <g stroke="#ffffff" stroke-opacity="0.13" stroke-width="1.5" stroke-linecap="round">
+                  <line x1="92" y1="186" x2="416" y2="186"/>
+                  <line x1="92" y1="230" x2="416" y2="230"/>
+                  <line x1="92" y1="274" x2="416" y2="274"/>
+                  <line x1="92" y1="318" x2="416" y2="318"/>
+                  <line x1="92" y1="362" x2="416" y2="362"/>
+                </g>
+
+                <!-- Soft area light cast below chart line -->
+                <path d="M98 367 L166 304 L218 331 L284 244 L340 278 L416 188 L416 376 L98 376 Z" fill="url(#mkt-area-fill)"/>
+
+                <!-- Layer 1: Wide atmospheric cyan bloom -->
+                <polyline points="98,367 166,304 218,331 284,244 340,278 416,188" stroke="#0db7d6" stroke-width="18" stroke-linecap="round" stroke-linejoin="round" opacity="0.34" filter="url(#mkt-glow-wide)"/>
+
+                <!-- Layer 2: Tight intense neon halo -->
+                <polyline points="98,367 166,304 218,331 284,244 340,278 416,188" stroke="#1bd0f2" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" opacity="0.65" filter="url(#mkt-glow-tight)"/>
+
+                <!-- Layer 3: Crisp saturated cyan tube -->
+                <polyline points="98,367 166,304 218,331 284,244 340,278 416,188" stroke="#1fd3f5" stroke-width="7.2" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- Layer 4: Hot white-cyan specular core -->
+                <polyline points="98,367 166,304 218,331 284,244 340,278 416,188" stroke="#c8f8ff" stroke-width="2.1" stroke-linecap="round" stroke-linejoin="round" opacity="0.88"/>
+
+                <!-- Peak luminous flare -->
+                <circle cx="416" cy="188" r="10" fill="#5eeeff" opacity="0.28" filter="url(#mkt-glow-tight)"/>
+                <circle cx="416" cy="188" r="3.4" fill="#e6fcff"/>
+              </g>
+
+              <!-- Metallic coral-to-cyan outer frame -->
+              <rect x="56" y="128" width="398" height="292" rx="28" stroke="url(#mkt-border-grad)" stroke-width="5.8"/>
+              <!-- Crisp inner bevel catchlight -->
+              <rect x="60" y="132" width="390" height="284" rx="24.5" stroke="url(#mkt-inner-bevel)" stroke-width="1.2"/>
+            </g>
+
+            <!-- Upright 3D Cyan Speech Bubble Badge -->
+            <g filter="url(#mkt-bubble-shadow)">
+              <!-- Main glossy pill -->
+              <path d="M350 76 H452 A36 36 0 0 1 488 112 A36 36 0 0 1 452 148 H366 L348 164 C345.5 166.2 342 164.5 342 161.2 V146.5 A36 36 0 0 1 314 112 A36 36 0 0 1 350 76 Z" fill="url(#mkt-bubble-grad)"/>
+
+              <!-- Top glass rim highlight -->
+              <path d="M350 78.2 H452 A33.8 33.8 0 0 1 485.8 112 A33.8 33.8 0 0 1 452 145.8 H365.2 L347 161.8 C345.5 163.2 344.2 162.4 344.2 160.5 V144.6 A33.8 33.8 0 0 1 316.2 112 A33.8 33.8 0 0 1 350 78.2 Z" stroke="url(#mkt-bubble-rim)" stroke-width="1.6"/>
+
+              <!-- Crisp white ↑ ₹42 with subtle depth shadow -->
+              <g filter="url(#mkt-text-shadow)">
+                <!-- Upward arrow -->
+                <g stroke="#ffffff" stroke-width="5.2" stroke-linecap="round" stroke-linejoin="round">
+                  <line x1="354" y1="128" x2="354" y2="97"/>
+                  <polyline points="342,109 354,97 366,109"/>
+                </g>
+
+                <!-- Rupee symbol ₹ -->
+                <path d="M382 97 H403 M382 106 H403 M385 97 C394.5 97 397.5 101 397.5 106 C397.5 111.5 394 115.5 385.5 115.5 H383 L398.5 128.5" stroke="#ffffff" stroke-width="5.1" stroke-linecap="round" stroke-linejoin="round"/>
+
+                <!-- Number 42 -->
+                <path d="M426 128 V98 L410 119 H431" stroke="#ffffff" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+                <path d="M440 105 C440.5 99.5 445 96.5 450.5 96.5 C456.2 96.5 460.5 100 460.5 105 C460.5 110.5 456 114.2 447.5 120.5 L440 127 H461.5" stroke="#ffffff" stroke-width="5.3" stroke-linecap="round" stroke-linejoin="round"/>
+              </g>
+            </g>
+          </svg>

@@ -8,13 +8,13 @@ export function SocialJukeboxIllustration() {
         className="pointer-events-none absolute inset-4 rounded-full bg-[var(--wp-accent)]/15 blur-2xl"
       />
       <img
-        src="/images/onboarding-jukebox.png"
+        src="/images/onboarding-jukebox.svg"
         alt=""
         width={512}
         height={512}
         loading="eager"
         decoding="async"
-        className="relative h-full w-full object-contain drop-shadow-md select-none"
+        className="relative h-full w-full object-contain select-none"
       />
     </div>
   );
@@ -28,13 +28,13 @@ export function DynamicMarketIllustration() {
         className="pointer-events-none absolute inset-5 rounded-3xl bg-[var(--wp-ticker)]/15 blur-2xl"
       />
       <img
-        src="/images/onboarding-market.png"
+        src="/images/onboarding-market.svg"
         alt=""
         width={512}
         height={512}
         loading="eager"
         decoding="async"
-        className="relative h-full w-full object-contain drop-shadow-md select-none"
+        className="relative h-full w-full object-contain select-none"
       />
     </div>
   );
@@ -48,13 +48,13 @@ export function CafesBarsIllustration() {
         className="pointer-events-none absolute inset-6 rounded-full bg-[var(--wp-accent)]/15 blur-2xl"
       />
       <img
-        src="/images/onboarding-cheers.png"
+        src="/images/onboarding-cheers.svg"
         alt=""
         width={512}
         height={512}
         loading="eager"
         decoding="async"
-        className="relative h-full w-full object-contain drop-shadow-md select-none"
+        className="relative h-full w-full object-contain select-none"
       />
     </div>
   );
@@ -68,12 +68,12 @@ interface VenueBannerArtProps {
 
 export function VenueBannerArt({ venueName, venueCity, tableCode }: VenueBannerArtProps) {
   return (
-    <div className="relative h-44 w-full overflow-hidden rounded-2xl border border-[var(--wp-border)] bg-[#231B15] shadow-sm sm:h-48">
+    <div className="relative h-44 w-full overflow-hidden rounded-2xl border border-[var(--wp-border)] bg-[#17110d] shadow-sm sm:h-48">
       <img
-        src="/images/venue-brew-room.jpg"
+        src="/images/venue-brew-room.svg"
         alt={`${venueName} interior`}
-        width={1280}
-        height={720}
+        width={960}
+        height={540}
         loading="eager"
         decoding="async"
         className="h-full w-full object-cover object-center select-none"
@@ -81,7 +81,7 @@ export function VenueBannerArt({ venueName, venueCity, tableCode }: VenueBannerA
 
       {/* Gradient scrim for high-contrast overlay text */}
       <div
-        className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/35 to-black/15"
+        className="absolute inset-0 bg-gradient-to-t from-black/85 via-black/30 to-black/10"
         aria-hidden="true"
       />
 

@@ -1,0 +1,672 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none" role="img" aria-label="Stylized vector illustration of a warm brew room interior with Edison bulbs, greenery, backlit bar, and leather booths">
+            <defs>
+              <!-- Room wall & floor gradients -->
+              <linearGradient id="br-wall" x1="480" y1="0" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#17110d"/>
+                <stop offset="52%" stop-color="#120e0b"/>
+                <stop offset="100%" stop-color="#0d0a08"/>
+              </linearGradient>
+
+              <linearGradient id="br-floor" x1="480" y1="395" x2="480" y2="540" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#1a1512"/>
+                <stop offset="55%" stop-color="#261f1a"/>
+                <stop offset="100%" stop-color="#14100e"/>
+              </linearGradient>
+
+              <!-- Window daylight glow -->
+              <linearGradient id="br-window-daylight" x1="60" y1="40" x2="290" y2="380" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#d8e3e8"/>
+                <stop offset="55%" stop-color="#a8b7be"/>
+                <stop offset="100%" stop-color="#6b7a80"/>
+              </linearGradient>
+
+              <!-- Plaster left wall catching daylight -->
+              <linearGradient id="br-plaster" x1="0" y1="120" x2="340" y2="280" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#4e4135"/>
+                <stop offset="60%" stop-color="#3a2f26"/>
+                <stop offset="100%" stop-color="#221b15"/>
+              </linearGradient>
+
+              <!-- Timber beam gradients -->
+              <linearGradient id="br-beam-dark" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#382214"/>
+                <stop offset="65%" stop-color="#26160c"/>
+                <stop offset="100%" stop-color="#180e08"/>
+              </linearGradient>
+              <linearGradient id="br-beam-lit" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#52331f"/>
+                <stop offset="55%" stop-color="#372012"/>
+                <stop offset="100%" stop-color="#22130a"/>
+              </linearGradient>
+
+              <!-- Backlit liquor shelf glow -->
+              <linearGradient id="br-shelf-glow" x1="0" y1="1" x2="0" y2="0">
+                <stop offset="0%" stop-color="#ffb84d" stop-opacity="0.92"/>
+                <stop offset="32%" stop-color="#e07d24" stop-opacity="0.58"/>
+                <stop offset="100%" stop-color="#361c0b" stop-opacity="0.35"/>
+              </linearGradient>
+
+              <!-- Bar cabinetry mahogany -->
+              <linearGradient id="br-wood-bar" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#3a2315"/>
+                <stop offset="100%" stop-color="#1c1009"/>
+              </linearGradient>
+
+              <!-- Cognac tufted leather booth -->
+              <linearGradient id="br-leather-top" x1="250" y1="388" x2="250" y2="520" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#874826"/>
+                <stop offset="22%" stop-color="#5e2e16"/>
+                <stop offset="72%" stop-color="#3b1b0c"/>
+                <stop offset="100%" stop-color="#1f0d05"/>
+              </linearGradient>
+
+              <linearGradient id="br-leather-seat" x1="120" y1="455" x2="120" y2="540" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#7c4121"/>
+                <stop offset="35%" stop-color="#512611"/>
+                <stop offset="100%" stop-color="#241007"/>
+              </linearGradient>
+
+              <!-- Reclaimed oak tabletop -->
+              <linearGradient id="br-table-top" x1="420" y1="428" x2="420" y2="480" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#74492b"/>
+                <stop offset="48%" stop-color="#57341d"/>
+                <stop offset="100%" stop-color="#361f10"/>
+              </linearGradient>
+
+              <!-- Edison bulb radial halos & glass -->
+              <radialGradient id="br-bulb-halo" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#ffcf70" stop-opacity="0.72"/>
+                <stop offset="35%" stop-color="#ff9933" stop-opacity="0.28"/>
+                <stop offset="75%" stop-color="#e06614" stop-opacity="0.06"/>
+                <stop offset="100%" stop-color="#e06614" stop-opacity="0"/>
+              </radialGradient>
+
+              <radialGradient id="br-bulb-glass" cx="50%" cy="55%" r="55%">
+                <stop offset="0%" stop-color="#fffef5"/>
+                <stop offset="32%" stop-color="#ffd77a"/>
+                <stop offset="75%" stop-color="#e88a2e" stop-opacity="0.88"/>
+                <stop offset="100%" stop-color="#a84e10" stop-opacity="0.72"/>
+              </radialGradient>
+
+              <linearGradient id="br-brass" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#4d341c"/>
+                <stop offset="45%" stop-color="#a87c4a"/>
+                <stop offset="100%" stop-color="#3d2714"/>
+              </linearGradient>
+
+              <!-- Foliage greens -->
+              <linearGradient id="br-leaf-bright" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#568238"/>
+                <stop offset="100%" stop-color="#264019"/>
+              </linearGradient>
+              <linearGradient id="br-leaf-dark" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#395c25"/>
+                <stop offset="100%" stop-color="#172910"/>
+              </linearGradient>
+
+              <!-- Atmospheric amber wash -->
+              <radialGradient id="br-room-warmth" cx="55%" cy="32%" r="60%">
+                <stop offset="0%" stop-color="#ff9d3b" stop-opacity="0.16"/>
+                <stop offset="65%" stop-color="#c45c14" stop-opacity="0.05"/>
+                <stop offset="100%" stop-color="#000000" stop-opacity="0"/>
+              </radialGradient>
+
+              <!-- Soft glow filter -->
+              <filter id="br-glow" x="-40%" y="-40%" width="180%" height="180%">
+                <feGaussianBlur stdDeviation="7"/>
+              </filter>
+              <filter id="br-soft" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="3"/>
+              </filter>
+
+              <clipPath id="br-frame-clip">
+                <rect x="0" y="0" width="960" height="540" rx="16"/>
+              </clipPath>
+            </defs>
+
+            <g clip-path="url(#br-frame-clip)">
+              <!-- 1. BASE INTERIOR WALL & FLOOR -->
+              <rect x="0" y="0" width="960" height="540" fill="url(#br-wall)"/>
+              <rect x="0" y="395" width="960" height="145" fill="url(#br-floor)"/>
+              <!-- Warm floor reflection pool -->
+              <ellipse cx="640" cy="465" rx="220" ry="48" fill="#d97a2b" opacity="0.09" filter="url(#br-glow)"/>
+
+              <!-- 2. LEFT PLASTER WALL & INDUSTRIAL DAYLIGHT WINDOWS -->
+              <polygon points="0,0 355,158 355,410 0,460" fill="url(#br-plaster)"/>
+              <!-- Window 1 (foreground left) -->
+              <g>
+                <polygon points="58,28 178,96 178,392 58,412" fill="url(#br-window-daylight)"/>
+                <!-- Soft outside architectural hint -->
+                <polygon points="108,165 174,178 174,380 108,386" fill="#8b989e" opacity="0.45"/>
+                <polygon points="62,280 112,272 112,395 62,402" fill="#b49e8d" opacity="0.35"/>
+                <!-- Window iron mullions -->
+                <path d="M58 28 L178 96 L178 392 L58 412 Z" stroke="#181513" stroke-width="8"/>
+                <line x1="118" y1="62" x2="118" y2="402" stroke="#181513" stroke-width="6"/>
+                <line x1="58" y1="215" x2="178" y2="245" stroke="#181513" stroke-width="5"/>
+                <line x1="58" y1="315" x2="178" y2="332" stroke="#181513" stroke-width="4.5"/>
+              </g>
+              <!-- Window 2 (mid-left) -->
+              <g>
+                <polygon points="246,128 318,164 318,378 246,388" fill="url(#br-window-daylight)" opacity="0.82"/>
+                <path d="M246 128 L318 164 L318 378 L246 388 Z" stroke="#181513" stroke-width="6"/>
+                <line x1="282" y1="146" x2="282" y2="383" stroke="#181513" stroke-width="4"/>
+                <line x1="246" y1="255" x2="318" y2="270" stroke="#181513" stroke-width="4"/>
+              </g>
+
+              <!-- 3. BACKLIT MAHOGANY BAR & LIQUOR SHELVES -->
+              <g id="br-back-bar">
+                <!-- Back bar wall surround -->
+                <rect x="355" y="208" width="555" height="162" fill="url(#br-wood-bar)"/>
+                <!-- Upper cornice molding -->
+                <rect x="350" y="204" width="565" height="9" fill="#462b1a"/>
+                <line x1="350" y1="213" x2="915" y2="213" stroke="#140b06" stroke-width="2"/>
+
+                <!-- Left dim alcove shelves -->
+                <rect x="366" y="224" width="96" height="132" fill="#170f0a"/>
+                <line x1="366" y1="258" x2="462" y2="258" stroke="#362114" stroke-width="3"/>
+                <line x1="366" y1="296" x2="462" y2="296" stroke="#362114" stroke-width="3"/>
+                <g opacity="0.72">
+                  <rect x="376" y="266" width="8" height="28" rx="2" fill="#6b3d1e"/>
+                  <rect x="389" y="272" width="7" height="22" rx="2" fill="#3a5234"/>
+                  <rect x="401" y="264" width="9" height="30" rx="2" fill="#8f5425"/>
+                  <rect x="416" y="270" width="8" height="24" rx="2" fill="#592c1b"/>
+                  <rect x="430" y="267" width="8" height="27" rx="2" fill="#9c6a32"/>
+                </g>
+
+                <!-- LEFT GLOWING SHELF BAY -->
+                <g>
+                  <rect x="478" y="224" width="86" height="128" fill="#1e120a"/>
+                  <!-- 3 Backlit shelf light strips -->
+                  <rect x="480" y="226" width="82" height="32" fill="url(#br-shelf-glow)"/>
+                  <rect x="480" y="262" width="82" height="32" fill="url(#br-shelf-glow)"/>
+                  <rect x="480" y="298" width="82" height="30" fill="url(#br-shelf-glow)" opacity="0.82"/>
+                  <!-- Shelf planks -->
+                  <rect x="478" y="257" width="86" height="4" fill="#2c1a0e"/>
+                  <rect x="478" y="293" width="86" height="4" fill="#2c1a0e"/>
+                  <rect x="478" y="327" width="86" height="4" fill="#2c1a0e"/>
+                  <!-- Row 1 glowing bottles -->
+                  <g>
+                    <rect x="486" y="236" width="8" height="21" rx="2" fill="#703414"/>
+                    <rect x="498" y="233" width="9" height="24" rx="2" fill="#b5591b"/>
+                    <rect x="511" y="238" width="7" height="19" rx="2" fill="#4f2510"/>
+                    <rect x="522" y="234" width="9" height="23" rx="2" fill="#d97b29"/>
+                    <rect x="536" y="237" width="8" height="20" rx="2" fill="#8c3f16"/>
+                    <rect x="548" y="235" width="8" height="22" rx="2" fill="#592812"/>
+                  </g>
+                  <!-- Row 2 glowing bottles -->
+                  <g>
+                    <rect x="485" y="271" width="7" height="22" rx="2" fill="#9e4d18"/>
+                    <rect x="496" y="274" width="8" height="19" rx="2" fill="#592710"/>
+                    <rect x="508" y="269" width="8" height="24" rx="2" fill="#cc7024"/>
+                    <rect x="520" y="273" width="7" height="20" rx="2" fill="#4d321c"/>
+                    <rect x="531" y="270" width="9" height="23" rx="2" fill="#b05218"/>
+                    <rect x="544" y="272" width="8" height="21" rx="2" fill="#753615"/>
+                  </g>
+                  <!-- Row 3 gleaming glassware -->
+                  <g stroke="#ffe7ba" stroke-width="1.3" opacity="0.78">
+                    <path d="M487 309 C487 316 493 316 493 309 M490 315 V326 M487 326 H493"/>
+                    <path d="M500 309 C500 316 506 316 506 309 M503 315 V326 M500 326 H506"/>
+                    <path d="M513 309 C513 316 519 316 519 309 M516 315 V326 M513 326 H519"/>
+                    <path d="M526 309 C526 316 532 316 532 309 M529 315 V326 M526 326 H532"/>
+                    <path d="M539 309 C539 316 545 316 545 309 M542 315 V326 M539 326 H545"/>
+                    <path d="M551 309 C551 316 557 316 557 309 M554 315 V326 M551 326 H557"/>
+                  </g>
+                </g>
+
+                <!-- CENTER MIRROR & BOTTLE TIER BAY -->
+                <g>
+                  <rect x="582" y="224" width="114" height="128" fill="#17100b"/>
+                  <!-- Warm mirror light reflection -->
+                  <rect x="586" y="228" width="106" height="58" fill="url(#br-shelf-glow)" opacity="0.45"/>
+                  <!-- Mid bottle tier -->
+                  <rect x="582" y="284" width="114" height="4" fill="#2c1a0e"/>
+                  <rect x="584" y="288" width="110" height="40" fill="url(#br-shelf-glow)" opacity="0.62"/>
+                  <!-- Dense silhouettes of craft spirits -->
+                  <g>
+                    <rect x="590" y="260" width="7" height="24" rx="2" fill="#8f4a1d"/>
+                    <rect x="601" y="256" width="8" height="28" rx="2" fill="#c7762a"/>
+                    <rect x="613" y="263" width="7" height="21" rx="2" fill="#4f2912"/>
+                    <rect x="624" y="255" width="9" height="29" rx="2" fill="#e08d34"/>
+                    <rect x="637" y="261" width="8" height="23" rx="2" fill="#3b5431"/>
+                    <rect x="649" y="258" width="8" height="26" rx="2" fill="#a8551d"/>
+                    <rect x="661" y="262" width="7" height="22" rx="2" fill="#6b3417"/>
+                    <rect x="672" y="257" width="8" height="27" rx="2" fill="#cf7f2b"/>
+                    <rect x="683" y="263" width="7" height="21" rx="2" fill="#592d14"/>
+                  </g>
+                  <!-- Lower bottle cluster + golden beer tap draft tower -->
+                  <g>
+                    <rect x="592" y="302" width="8" height="26" rx="2" fill="#703616"/>
+                    <rect x="606" y="305" width="7" height="23" rx="2" fill="#b36020"/>
+                    <rect x="618" y="300" width="8" height="28" rx="2" fill="#542812"/>
+                    <rect x="656" y="303" width="8" height="25" rx="2" fill="#9c4f1c"/>
+                    <rect x="670" y="301" width="9" height="27" rx="2" fill="#c77228"/>
+                    <!-- Brass draft beer tower -->
+                    <rect x="634" y="310" width="6" height="44" rx="2" fill="url(#br-brass)"/>
+                    <rect x="644" y="310" width="6" height="44" rx="2" fill="url(#br-brass)"/>
+                    <rect x="630" y="307" width="24" height="6" rx="2" fill="#d9a157"/>
+                  </g>
+                </g>
+
+                <!-- RIGHT GLOWING SHELF BAY -->
+                <g>
+                  <rect x="714" y="224" width="86" height="128" fill="#1e120a"/>
+                  <rect x="716" y="226" width="82" height="32" fill="url(#br-shelf-glow)"/>
+                  <rect x="716" y="262" width="82" height="32" fill="url(#br-shelf-glow)"/>
+                  <rect x="716" y="298" width="82" height="30" fill="url(#br-shelf-glow)" opacity="0.82"/>
+                  <rect x="714" y="257" width="86" height="4" fill="#2c1a0e"/>
+                  <rect x="714" y="293" width="86" height="4" fill="#2c1a0e"/>
+                  <rect x="714" y="327" width="86" height="4" fill="#2c1a0e"/>
+                  <!-- Row 1 bottles -->
+                  <g>
+                    <rect x="722" y="236" width="8" height="21" rx="2" fill="#9e4d18"/>
+                    <rect x="734" y="233" width="9" height="24" rx="2" fill="#d47826"/>
+                    <rect x="747" y="237" width="7" height="20" rx="2" fill="#542812"/>
+                    <rect x="758" y="234" width="9" height="23" rx="2" fill="#b3561a"/>
+                    <rect x="772" y="236" width="8" height="21" rx="2" fill="#703616"/>
+                    <rect x="784" y="235" width="8" height="22" rx="2" fill="#c97428"/>
+                  </g>
+                  <!-- Row 2 bottles -->
+                  <g>
+                    <rect x="721" y="272" width="8" height="21" rx="2" fill="#632d12"/>
+                    <rect x="733" y="269" width="8" height="24" rx="2" fill="#ba5e1d"/>
+                    <rect x="745" y="273" width="7" height="20" rx="2" fill="#8c4217"/>
+                    <rect x="756" y="270" width="9" height="23" rx="2" fill="#d9802b"/>
+                    <rect x="769" y="273" width="8" height="20" rx="2" fill="#522612"/>
+                    <rect x="781" y="271" width="8" height="22" rx="2" fill="#a8541b"/>
+                  </g>
+                  <!-- Row 3 gleaming glassware -->
+                  <g stroke="#ffe7ba" stroke-width="1.3" opacity="0.78">
+                    <path d="M723 309 C723 316 729 316 729 309 M726 315 V326 M723 326 H729"/>
+                    <path d="M736 309 C736 316 742 316 742 309 M739 315 V326 M736 326 H742"/>
+                    <path d="M749 309 C749 316 755 316 755 309 M752 315 V326 M749 326 H755"/>
+                    <path d="M762 309 C762 316 768 316 768 309 M765 315 V326 M762 326 H768"/>
+                    <path d="M775 309 C775 316 781 316 781 309 M778 315 V326 M775 326 H781"/>
+                    <path d="M787 309 C787 316 793 316 793 309 M790 315 V326 M787 326 H793"/>
+                  </g>
+                </g>
+
+                <!-- Far-right glassware alcove -->
+                <rect x="814" y="224" width="84" height="128" fill="#140e0a"/>
+                <line x1="814" y1="262" x2="898" y2="262" stroke="#362114" stroke-width="3"/>
+                <line x1="814" y1="298" x2="898" y2="298" stroke="#362114" stroke-width="3"/>
+
+                <!-- Bartender & seated patrons (subtle atmospheric silhouettes) -->
+                <g opacity="0.88">
+                  <!-- Bartender behind counter -->
+                  <circle cx="803" cy="316" r="8" fill="#7d533b"/>
+                  <path d="M786 356 C787 336 793 328 803 328 C813 328 819 336 820 356 Z" fill="#1e1b1a"/>
+                  <!-- Patron 1 (dark silhouette) -->
+                  <circle cx="834" cy="322" r="10" fill="#1c1512"/>
+                  <path d="M812 378 C813 346 821 334 834 334 C847 334 856 346 858 378 Z" fill="#121010"/>
+                  <!-- Patron 2 (warm light sweater) -->
+                  <circle cx="884" cy="318" r="9.5" fill="#6b4632"/>
+                  <path d="M864 374 C866 344 873 332 885 332 C897 332 904 344 906 374 Z" fill="#8f8175"/>
+                </g>
+
+                <!-- Long Bar Counter -->
+                <rect x="380" y="356" width="538" height="11" rx="2" fill="#5e3a23"/>
+                <line x1="380" y1="358" x2="918" y2="358" stroke="#a6724b" stroke-width="1.5" opacity="0.65"/>
+                <rect x="384" y="367" width="530" height="72" fill="#1d110a"/>
+
+                <!-- Barstools row -->
+                <g fill="#2b180e" stroke="#120a06" stroke-width="1.5">
+                  <!-- Stool 1 -->
+                  <path d="M525 372 Q545 366 565 372 L561 398 L529 398 Z"/>
+                  <line x1="533" y1="398" x2="528" y2="444" stroke="#181210" stroke-width="3"/>
+                  <line x1="557" y1="398" x2="562" y2="444" stroke="#181210" stroke-width="3"/>
+                  <!-- Stool 2 -->
+                  <path d="M598 372 Q618 366 638 372 L634 398 L602 398 Z"/>
+                  <line x1="606" y1="398" x2="601" y2="444" stroke="#181210" stroke-width="3"/>
+                  <line x1="630" y1="398" x2="635" y2="444" stroke="#181210" stroke-width="3"/>
+                  <!-- Stool 3 -->
+                  <path d="M672 372 Q692 366 712 372 L708 398 L676 398 Z"/>
+                  <line x1="680" y1="398" x2="675" y2="444" stroke="#181210" stroke-width="3"/>
+                  <line x1="704" y1="398" x2="709" y2="444" stroke="#181210" stroke-width="3"/>
+                  <!-- Stool 4 -->
+                  <path d="M744 372 Q764 366 784 372 L780 398 L748 398 Z"/>
+                  <line x1="752" y1="398" x2="747" y2="444" stroke="#181210" stroke-width="3"/>
+                  <line x1="776" y1="398" x2="781" y2="444" stroke="#181210" stroke-width="3"/>
+                </g>
+              </g>
+
+              <!-- 4. EXPOSED TIMBER CEILING RAFTERS & X-BRACING -->
+              <g id="br-ceiling">
+                <!-- Deep ceiling cavity -->
+                <polygon points="185,0 960,0 960,152 355,152" fill="#160d07"/>
+
+                <!-- Diagonal cross-bracing between rafters -->
+                <g stroke="#362013" stroke-width="4" opacity="0.82">
+                  <line x1="305" y1="38" x2="388" y2="66"/>
+                  <line x1="388" y1="38" x2="305" y2="66"/>
+                  <line x1="402" y1="38" x2="470" y2="66"/>
+                  <line x1="470" y1="38" x2="402" y2="66"/>
+                  <line x1="484" y1="38" x2="548" y2="66"/>
+                  <line x1="548" y1="38" x2="484" y2="66"/>
+                  <line x1="564" y1="38" x2="632" y2="66"/>
+                  <line x1="632" y1="38" x2="564" y2="66"/>
+                  <line x1="650" y1="38" x2="730" y2="66"/>
+                  <line x1="730" y1="38" x2="650" y2="66"/>
+                  <line x1="748" y1="38" x2="845" y2="66"/>
+                  <line x1="845" y1="38" x2="748" y2="66"/>
+                </g>
+
+                <!-- Perspective ceiling joists -->
+                <g fill="url(#br-beam-lit)" stroke="#140b06" stroke-width="1.2">
+                  <polygon points="195,0 222,0 356,142 342,142"/>
+                  <polygon points="278,0 302,0 398,142 385,142"/>
+                  <polygon points="366,0 388,0 442,142 430,142"/>
+                  <polygon points="452,0 472,0 486,142 475,142"/>
+                  <polygon points="538,0 558,0 532,142 521,142"/>
+                  <polygon points="622,0 644,0 582,142 570,142"/>
+                  <polygon points="712,0 736,0 638,142 624,142"/>
+                  <polygon points="808,0 834,0 704,142 688,142"/>
+                  <polygon points="908,0 936,0 784,142 766,142"/>
+                </g>
+
+                <!-- Heavy main horizontal timber cross-beam -->
+                <rect x="260" y="88" width="700" height="32" fill="url(#br-beam-dark)"/>
+                <line x1="260" y1="90" x2="960" y2="90" stroke="#5e3a22" stroke-width="2" opacity="0.6"/>
+                <line x1="260" y1="120" x2="960" y2="120" stroke="#0c0704" stroke-width="3"/>
+
+                <!-- Far-right heavy vertical timber pillar -->
+                <rect x="892" y="118" width="52" height="422" fill="url(#br-beam-dark)"/>
+                <line x1="894" y1="118" x2="894" y2="540" stroke="#613c24" stroke-width="2" opacity="0.55"/>
+              </g>
+
+              <!-- Warm atmospheric room wash -->
+              <rect x="0" y="0" width="960" height="540" fill="url(#br-room-warmth)"/>
+
+              <!-- 5. GLOWING HANGING EDISON FILAMENT BULBS (MULTI-DEPTH) -->
+              <g id="br-edison-bulbs">
+                <!-- Background smaller Edison bulbs across bar -->
+                <g>
+                  <!-- (408, 224) -->
+                  <line x1="408" y1="120" x2="408" y2="212" stroke="#241a14" stroke-width="1.4"/>
+                  <circle cx="408" cy="224" r="24" fill="url(#br-bulb-halo)"/>
+                  <rect x="404.5" y="207" width="7" height="9" rx="1.5" fill="url(#br-brass)"/>
+                  <circle cx="408" cy="224" r="9.5" fill="url(#br-bulb-glass)"/>
+                  <path d="M406 221 V227 M410 221 V227" stroke="#fffef2" stroke-width="1.3" stroke-linecap="round"/>
+
+                  <!-- (456, 192) -->
+                  <line x1="456" y1="118" x2="456" y2="178" stroke="#241a14" stroke-width="1.4"/>
+                  <circle cx="456" cy="192" r="22" fill="url(#br-bulb-halo)"/>
+                  <rect x="453" y="174" width="6" height="8" rx="1.5" fill="url(#br-brass)"/>
+                  <path d="M453 182 L459 182 L462 195 C462 200 459 203 456 203 C453 203 450 200 450 195 Z" fill="url(#br-bulb-glass)"/>
+                  <line x1="456" y1="187" x2="456" y2="198" stroke="#fffef2" stroke-width="1.4" stroke-linecap="round"/>
+
+                  <!-- (457, 225) -->
+                  <line x1="457" y1="203" x2="457" y2="215" stroke="#241a14" stroke-width="1.2" opacity="0.6"/>
+                  <circle cx="457" cy="225" r="18" fill="url(#br-bulb-halo)"/>
+                  <ellipse cx="457" cy="225" rx="6" ry="8.5" fill="url(#br-bulb-glass)"/>
+
+                  <!-- (568, 255) -->
+                  <line x1="568" y1="120" x2="568" y2="245" stroke="#241a14" stroke-width="1.3"/>
+                  <circle cx="568" cy="255" r="22" fill="url(#br-bulb-halo)"/>
+                  <circle cx="568" cy="255" r="8" fill="url(#br-bulb-glass)"/>
+
+                  <!-- (602, 202) -->
+                  <line x1="602" y1="120" x2="602" y2="190" stroke="#241a14" stroke-width="1.4"/>
+                  <circle cx="602" cy="202" r="24" fill="url(#br-bulb-halo)"/>
+                  <rect x="599" y="185" width="6" height="8" rx="1.5" fill="url(#br-brass)"/>
+                  <circle cx="602" cy="202" r="8.8" fill="url(#br-bulb-glass)"/>
+                  <line x1="602" y1="197" x2="602" y2="206" stroke="#fffef2" stroke-width="1.4" stroke-linecap="round"/>
+
+                  <!-- (696, 254) -->
+                  <line x1="696" y1="120" x2="696" y2="244" stroke="#241a14" stroke-width="1.3"/>
+                  <circle cx="696" cy="254" r="22" fill="url(#br-bulb-halo)"/>
+                  <circle cx="696" cy="254" r="8" fill="url(#br-bulb-glass)"/>
+
+                  <!-- (766, 206) -->
+                  <line x1="766" y1="120" x2="766" y2="194" stroke="#241a14" stroke-width="1.4"/>
+                  <circle cx="766" cy="206" r="26" fill="url(#br-bulb-halo)"/>
+                  <rect x="762.5" y="188" width="7" height="9" rx="1.5" fill="url(#br-brass)"/>
+                  <circle cx="766" cy="206" r="9.5" fill="url(#br-bulb-glass)"/>
+                  <line x1="766" y1="201" x2="766" y2="211" stroke="#fffef2" stroke-width="1.5" stroke-linecap="round"/>
+
+                  <!-- (822, 254) -->
+                  <line x1="822" y1="120" x2="822" y2="244" stroke="#241a14" stroke-width="1.3"/>
+                  <circle cx="822" cy="254" r="20" fill="url(#br-bulb-halo)"/>
+                  <circle cx="822" cy="254" r="7.5" fill="url(#br-bulb-glass)"/>
+                </g>
+
+                <!-- Midground Edison bulbs -->
+                <!-- (380, 190) Classic Globe -->
+                <g>
+                  <line x1="380" y1="0" x2="380" y2="165" stroke="#1e1510" stroke-width="1.8"/>
+                  <circle cx="380" cy="190" r="40" fill="url(#br-bulb-halo)"/>
+                  <rect x="374" y="158" width="12" height="16" rx="2" fill="url(#br-brass)"/>
+                  <circle cx="380" cy="190" r="14.5" fill="url(#br-bulb-glass)" stroke="#ffdfb0" stroke-opacity="0.45" stroke-width="1"/>
+                  <path d="M377 183 L378 195 M383 183 L382 195 M378 195 Q380 198 382 195" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+                  <path d="M371 184 A10 10 0 0 1 378 178" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" opacity="0.65"/>
+                </g>
+
+                <!-- (429, 136) ST64 Teardrop -->
+                <g>
+                  <line x1="429" y1="0" x2="429" y2="108" stroke="#1e1510" stroke-width="1.8"/>
+                  <circle cx="429" cy="138" r="44" fill="url(#br-bulb-halo)"/>
+                  <rect x="423.5" y="102" width="11" height="16" rx="2" fill="url(#br-brass)"/>
+                  <path d="M424 118 L434 118 L440 140 C441 149 435 155 429 155 C423 155 417 149 418 140 Z" fill="url(#br-bulb-glass)" stroke="#ffdfb0" stroke-opacity="0.45" stroke-width="1"/>
+                  <path d="M426 126 V146 M432 126 V146 M429 124 V148" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+                </g>
+
+                <!-- (636, 174) Teardrop -->
+                <g>
+                  <line x1="636" y1="0" x2="636" y2="148" stroke="#1e1510" stroke-width="1.6"/>
+                  <circle cx="636" cy="174" r="36" fill="url(#br-bulb-halo)"/>
+                  <rect x="631" y="142" width="10" height="14" rx="2" fill="url(#br-brass)"/>
+                  <path d="M631.5 156 L640.5 156 L645.5 176 C646 183 641 188 636 188 C631 188 626 183 626.5 176 Z" fill="url(#br-bulb-glass)" stroke="#ffdfb0" stroke-opacity="0.4" stroke-width="1"/>
+                  <path d="M634 163 V180 M638 163 V180" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round"/>
+                </g>
+
+                <!-- (836, 150) Globe -->
+                <g>
+                  <line x1="836" y1="0" x2="836" y2="128" stroke="#1e1510" stroke-width="1.7"/>
+                  <circle cx="836" cy="152" r="38" fill="url(#br-bulb-halo)"/>
+                  <rect x="830.5" y="122" width="11" height="14" rx="2" fill="url(#br-brass)"/>
+                  <circle cx="836" cy="152" r="13.5" fill="url(#br-bulb-glass)" stroke="#ffdfb0" stroke-opacity="0.45" stroke-width="1"/>
+                  <path d="M833.5 146 V157 M838.5 146 V157" stroke="#ffffff" stroke-width="1.6" stroke-linecap="round"/>
+                </g>
+
+                <!-- HERO FOREGROUND EDISON BULBS -->
+                <!-- (321, 80) Hero Left ST64 Teardrop -->
+                <g>
+                  <line x1="321" y1="0" x2="321" y2="38" stroke="#1a120d" stroke-width="2.4"/>
+                  <circle cx="321" cy="84" r="66" fill="url(#br-bulb-halo)"/>
+                  <rect x="313" y="28" width="16" height="24" rx="3" fill="url(#br-brass)"/>
+                  <path d="M314 52 L328 52 L337 86 C339 101 331 112 321 112 C311 112 303 101 305 86 Z" fill="url(#br-bulb-glass)" stroke="#ffe8c2" stroke-opacity="0.55" stroke-width="1.3"/>
+                  <path d="M316 66 V98 M321 63 V101 M326 66 V98" stroke="#ffffff" stroke-width="2.2" stroke-linecap="round"/>
+                  <path d="M310 74 C308 84 309 94 313 101" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.55"/>
+                </g>
+
+                <!-- (688, 100) Hero Right Large Globe -->
+                <g>
+                  <line x1="688" y1="0" x2="688" y2="66" stroke="#1a120d" stroke-width="2.2"/>
+                  <circle cx="688" cy="102" r="64" fill="url(#br-bulb-halo)"/>
+                  <rect x="680.5" y="56" width="15" height="22" rx="3" fill="url(#br-brass)"/>
+                  <circle cx="688" cy="102" r="19" fill="url(#br-bulb-glass)" stroke="#ffe8c2" stroke-opacity="0.55" stroke-width="1.3"/>
+                  <path d="M684 91 L685 110 M688 89 V112 M692 91 L691 110" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+                  <path d="M676 93 A14 14 0 0 1 686 86" stroke="#ffffff" stroke-width="1.8" stroke-linecap="round" opacity="0.65"/>
+                </g>
+
+                <!-- (918, 200) Hero Far-Right Teardrop -->
+                <g>
+                  <line x1="918" y1="0" x2="918" y2="168" stroke="#1a120d" stroke-width="2"/>
+                  <circle cx="918" cy="202" r="52" fill="url(#br-bulb-halo)"/>
+                  <rect x="911.5" y="160" width="13" height="19" rx="2.5" fill="url(#br-brass)"/>
+                  <path d="M912 179 L924 179 L930 206 C931 217 925 224 918 224 C911 224 905 217 906 206 Z" fill="url(#br-bulb-glass)" stroke="#ffe8c2" stroke-opacity="0.5" stroke-width="1.2"/>
+                  <path d="M915 190 V214 M918 188 V216 M921 190 V214" stroke="#ffffff" stroke-width="1.9" stroke-linecap="round"/>
+                </g>
+              </g>
+
+              <!-- 6. LUSH HANGING FERNS & POTTED GREENERY (LEFT WINDOW WALL) -->
+              <g id="br-greenery">
+                <!-- Hanging pot cords -->
+                <line x1="194" y1="22" x2="178" y2="115" stroke="#1c1814" stroke-width="2"/>
+                <line x1="194" y1="22" x2="214" y2="115" stroke="#1c1814" stroke-width="2"/>
+
+                <!-- Top-left cascading pothos vines & pointed heart leaves -->
+                <g stroke="#1b2d12" stroke-width="2.2" fill="none" opacity="0.85">
+                  <path d="M76 0 Q64 95 72 265"/>
+                  <path d="M112 0 Q124 115 104 280"/>
+                  <path d="M44 0 Q28 110 42 255"/>
+                </g>
+                <g fill="url(#br-leaf-dark)" stroke="#12210c" stroke-width="1">
+                  <!-- Pointed organic pothos leaves -->
+                  <path d="M62 24 C42 14 14 26 8 54 C30 62 56 54 62 24 Z"/>
+                  <path d="M92 22 C116 14 146 32 152 62 C126 68 98 54 92 22 Z"/>
+                  <path d="M126 64 C150 62 174 84 172 114 C146 112 126 92 126 64 Z"/>
+                  <path d="M74 78 C46 72 16 92 14 124 C42 126 68 108 74 78 Z"/>
+                  <path d="M108 118 C134 116 156 140 152 170 C126 168 108 146 108 118 Z"/>
+                  <path d="M68 148 C40 148 16 172 18 204 C46 200 68 178 68 148 Z"/>
+                  <path d="M100 188 C126 190 144 214 138 242 C114 238 98 216 100 188 Z"/>
+                  <path d="M58 214 C34 218 14 242 20 270 C44 264 60 242 58 214 Z"/>
+                </g>
+                <g fill="url(#br-leaf-bright)">
+                  <!-- Daylight-catching inner leaves with subtle midrib -->
+                  <path d="M98 48 C120 44 140 60 138 84 C116 84 98 70 98 48 Z"/>
+                  <path d="M84 114 C62 116 44 134 48 158 C70 154 86 136 84 114 Z"/>
+                  <path d="M116 164 C138 166 154 186 148 210 C128 206 114 186 116 164 Z"/>
+                  <path d="M88 222 C70 226 56 244 62 266 C80 260 92 242 88 222 Z"/>
+                </g>
+
+                <!-- Hanging Boston Fern (mid-left) with layered feathered fronds -->
+                <g>
+                  <!-- Woven planter basket -->
+                  <path d="M174 146 L218 146 L211 174 L181 174 Z" fill="#231c17" stroke="#120e0b" stroke-width="1.5"/>
+                  <!-- Arching feathered fern fronds -->
+                  <g fill="url(#br-leaf-bright)" opacity="0.95">
+                    <path d="M196 146 Q162 126 138 158 Q166 146 194 152 Z"/>
+                    <path d="M196 146 Q156 156 140 206 Q166 176 194 156 Z"/>
+                    <path d="M196 146 Q174 184 170 244 Q188 198 198 158 Z"/>
+                    <path d="M196 146 Q204 190 218 252 Q212 196 202 156 Z"/>
+                    <path d="M196 146 Q226 172 252 216 Q230 174 204 150 Z"/>
+                    <path d="M196 146 Q236 140 268 170 Q234 148 204 146 Z"/>
+                    <path d="M196 146 Q180 104 166 86 Q192 108 198 144 Z"/>
+                    <path d="M196 146 Q216 106 236 94 Q216 118 202 144 Z"/>
+                  </g>
+                  <g fill="url(#br-leaf-dark)" opacity="0.88">
+                    <path d="M196 146 Q152 142 132 182 Q160 160 192 152 Z"/>
+                    <path d="M196 146 Q218 184 242 234 Q220 184 202 154 Z"/>
+                  </g>
+                  <!-- Second hanging vine cluster near Window 2 -->
+                  <g fill="url(#br-leaf-dark)">
+                    <path d="M276 168 C298 164 318 184 316 210 C294 208 276 190 276 168 Z"/>
+                    <path d="M306 202 C328 204 344 226 338 252 C316 248 304 228 306 202 Z"/>
+                    <path d="M286 220 C268 226 258 248 266 272 C284 264 292 242 286 220 Z"/>
+                  </g>
+                </g>
+
+                <!-- Potted plants on windowsill behind booth -->
+                <!-- Terracotta & ceramic pots -->
+                <path d="M126 392 L162 392 L156 428 L132 428 Z" fill="#6b4b38"/>
+                <path d="M174 386 L204 386 L199 420 L179 420 Z" fill="#52463d"/>
+                <path d="M254 368 L286 368 L281 402 L259 402 Z" fill="#2b2622"/>
+
+                <!-- Broad tropical leaves (peace lily & ferns) -->
+                <g fill="url(#br-leaf-bright)">
+                  <!-- Left windowsill fern -->
+                  <path d="M116 394 Q88 340 62 315 Q96 325 122 384 Z"/>
+                  <path d="M128 392 Q115 328 112 294 Q134 326 138 386 Z"/>
+                  <path d="M142 392 Q158 332 174 304 Q166 346 148 390 Z"/>
+                  <!-- Center upright plant -->
+                  <path d="M188 386 Q162 326 168 286 Q192 322 194 384 Z"/>
+                  <path d="M192 386 Q216 330 232 308 Q218 352 198 386 Z"/>
+                  <!-- Bold peace lily near booth -->
+                  <path d="M268 370 Q232 318 228 286 Q262 308 274 368 Z"/>
+                  <path d="M272 370 Q278 308 294 282 Q296 324 278 370 Z"/>
+                  <path d="M276 370 Q314 328 334 316 Q312 356 280 372 Z"/>
+                </g>
+                <!-- Foreground far-left potted plant -->
+                <g fill="url(#br-leaf-dark)">
+                  <path d="M36 422 Q8 378 2 346 Q32 364 46 416 Z"/>
+                  <path d="M48 422 Q56 366 84 348 Q74 390 56 422 Z"/>
+                  <path d="M58 424 Q96 382 120 380 Q94 410 64 426 Z"/>
+                </g>
+              </g>
+
+              <!-- 7. FOREGROUND TUFTED COGNAC LEATHER BOOTH & WOOD TABLES -->
+              <g id="br-foreground-furniture">
+                <!-- Back wooden booth partition -->
+                <rect x="288" y="376" width="248" height="20" fill="#2d1a0f"/>
+                <line x1="288" y1="377" x2="536" y2="377" stroke="#6b4328" stroke-width="1.6"/>
+
+                <!-- Curved Tufted Cognac Leather Banquette Backrest -->
+                <path d="M128 438 C140 412 195 394 295 394 L526 394 C532 394 535 398 535 404 L535 492 L245 540 L128 485 Z" fill="url(#br-leather-top)" stroke="#1a0b05" stroke-width="2"/>
+
+                <!-- Vertical channel-tufting seams & warm specular ridges -->
+                <g stroke="#240e06" stroke-width="2.2" opacity="0.72">
+                  <line x1="176" y1="414" x2="196" y2="496"/>
+                  <line x1="218" y1="402" x2="236" y2="494"/>
+                  <line x1="264" y1="396" x2="274" y2="492"/>
+                  <line x1="312" y1="394" x2="316" y2="490"/>
+                  <line x1="362" y1="394" x2="362" y2="490"/>
+                  <line x1="412" y1="394" x2="412" y2="490"/>
+                  <line x1="462" y1="394" x2="462" y2="490"/>
+                  <line x1="504" y1="394" x2="504" y2="490"/>
+                </g>
+                <!-- Soft warm Edison highlight along leather bolster top -->
+                <path d="M138 435 C154 412 204 398 295 398 L528 398" stroke="#b87144" stroke-width="3" stroke-linecap="round" opacity="0.62"/>
+
+                <!-- Foreground left booth arm / bench -->
+                <path d="M0 468 C45 452 145 446 238 456 C246 457 250 463 250 472 L250 540 L0 540 Z" fill="url(#br-leather-seat)" stroke="#170904" stroke-width="2.2"/>
+                <path d="M4 470 C54 456 146 450 236 459" stroke="#ad663b" stroke-width="2.6" stroke-linecap="round" opacity="0.58"/>
+                <g stroke="#210d05" stroke-width="2" opacity="0.68">
+                  <line x1="48" y1="462" x2="42" y2="540"/>
+                  <line x1="104" y1="454" x2="102" y2="540"/>
+                  <line x1="162" y1="453" x2="164" y2="540"/>
+                  <line x1="214" y1="457" x2="218" y2="540"/>
+                </g>
+
+                <!-- Center Foreground Reclaimed Oak Dining Table -->
+                <g>
+                  <!-- Table shadow & pedestal leg -->
+                  <rect x="415" y="480" width="26" height="60" fill="#0d0a08"/>
+                  <!-- Perspective wooden tabletop -->
+                  <polygon points="366,430 526,430 536,474 312,474" fill="url(#br-table-top)" stroke="#1f1108" stroke-width="1.8"/>
+                  <!-- Subtle horizontal plank lines -->
+                  <line x1="354" y1="444" x2="529" y2="444" stroke="#361e0f" stroke-width="1.2" opacity="0.65"/>
+                  <line x1="336" y1="458" x2="532" y2="458" stroke="#361e0f" stroke-width="1.2" opacity="0.65"/>
+                  <!-- Overhead warm light sheen on wood -->
+                  <ellipse cx="432" cy="452" rx="68" ry="14" fill="#ffb86b" opacity="0.16" filter="url(#br-soft)"/>
+                  <!-- Thick front tabletop edge -->
+                  <rect x="312" y="474" width="224" height="9" fill="#2c180c"/>
+                  <line x1="312" y1="475" x2="536" y2="475" stroke="#8a5a38" stroke-width="1.2" opacity="0.6"/>
+                </g>
+
+                <!-- Two Angled Leather Chairs on Right of Center Table -->
+                <g>
+                  <!-- Back chair -->
+                  <path d="M568 424 C576 422 585 426 582 438 L560 492 L505 496 L505 510 L568 510 L588 432 Z" fill="#4f2713" stroke="#180a04" stroke-width="1.8"/>
+                  <path d="M578 426 L557 485" stroke="#b56c3f" stroke-width="2" stroke-linecap="round" opacity="0.65"/>
+                  <!-- Front chair -->
+                  <path d="M585 442 C595 440 605 446 600 460 L576 534 L502 534 L504 516 L562 512 L585 442 Z" fill="#5e2f17" stroke="#180a04" stroke-width="2"/>
+                  <path d="M597 446 L574 524" stroke="#c47848" stroke-width="2.4" stroke-linecap="round" opacity="0.72"/>
+                </g>
+
+                <!-- Right-Side Café Tables & Chairs -->
+                <g>
+                  <!-- Mid-right table -->
+                  <polygon points="706,404 824,404 834,422 694,422" fill="url(#br-table-top)" stroke="#1c0f08" stroke-width="1.5"/>
+                  <rect x="752" y="422" width="12" height="84" fill="#120d0a"/>
+                  <!-- Mid-right chair -->
+                  <path d="M756 414 L816 414 C822 414 824 419 822 426 L812 478 L754 478 L750 424 C750 418 752 414 756 414 Z" fill="#462210" stroke="#170a04" stroke-width="1.6"/>
+                  <line x1="758" y1="416" x2="814" y2="416" stroke="#9e5e36" stroke-width="1.6" opacity="0.6"/>
+
+                  <!-- Foreground-right table -->
+                  <polygon points="776,442 960,442 960,474 794,474" fill="url(#br-table-top)" stroke="#1c0f08" stroke-width="1.8"/>
+                  <rect x="794" y="474" width="166" height="8" fill="#2b170b"/>
+                  <!-- Foreground-right chair -->
+                  <path d="M792 430 L862 430 C870 430 874 436 872 446 L864 516 L798 516 L788 446 C787 436 789 430 792 430 Z" fill="#522813" stroke="#170a04" stroke-width="1.8"/>
+                  <line x1="796" y1="432" x2="860" y2="432" stroke="#ab673d" stroke-width="2" opacity="0.65"/>
+                </g>
+
+                <!-- Very front bottom table edge (cinematic framing) -->
+                <polygon points="274,512 536,512 544,540 242,540" fill="url(#br-table-top)" stroke="#1c0f08" stroke-width="1.8"/>
+                <line x1="274" y1="513" x2="536" y2="513" stroke="#96633e" stroke-width="1.5" opacity="0.65"/>
+                <!-- Bottom-right foreground chair top hint -->
+                <path d="M624 540 L638 504 C644 494 662 496 672 512 L688 540 Z" fill="#592c16" stroke="#180a04" stroke-width="2"/>
+                <path d="M642 504 C648 498 660 500 668 512" stroke="#b86f42" stroke-width="2" stroke-linecap="round" opacity="0.7"/>
+              </g>
+            </g>
+          </svg>

@@ -1,0 +1,277 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none" role="img" aria-label="Two hands clinking frothy beer glasses">
+            <defs>
+              <!-- Translucent backlit golden-amber beer (left) -->
+              <radialGradient id="chs-beer-l" cx="56%" cy="42%" r="65%" fx="58%" fy="36%">
+                <stop offset="0%" stop-color="#ffd56b"/>
+                <stop offset="38%" stop-color="#fca430"/>
+                <stop offset="78%" stop-color="#e37314"/>
+                <stop offset="100%" stop-color="#b54b08"/>
+              </radialGradient>
+
+              <!-- Translucent backlit golden-amber beer (right) -->
+              <radialGradient id="chs-beer-r" cx="44%" cy="42%" r="65%" fx="42%" fy="36%">
+                <stop offset="0%" stop-color="#ffd56b"/>
+                <stop offset="38%" stop-color="#fba02c"/>
+                <stop offset="78%" stop-color="#df6e12"/>
+                <stop offset="100%" stop-color="#b14807"/>
+              </radialGradient>
+
+              <!-- Glass specular vertical sheen -->
+              <linearGradient id="chs-glass-glare" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+                <stop offset="35%" stop-color="#ffffff" stop-opacity="0.58"/>
+                <stop offset="65%" stop-color="#ffffff" stop-opacity="0.32"/>
+                <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+              </linearGradient>
+
+              <!-- Heavy clear glass base gradient -->
+              <linearGradient id="chs-base-glass" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f7dfb8"/>
+                <stop offset="35%" stop-color="#ebe4d5"/>
+                <stop offset="75%" stop-color="#cfc6b4"/>
+                <stop offset="100%" stop-color="#a89f8d"/>
+              </linearGradient>
+
+              <!-- Dimensional creamy foam gradient -->
+              <linearGradient id="chs-foam-top" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffffff"/>
+                <stop offset="55%" stop-color="#f6efe0"/>
+                <stop offset="100%" stop-color="#dcd0b5"/>
+              </linearGradient>
+
+              <!-- Inside-glass foam collar gradient -->
+              <linearGradient id="chs-foam-body" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#fbf7ec"/>
+                <stop offset="70%" stop-color="#efe5cd"/>
+                <stop offset="100%" stop-color="#dfcfab"/>
+              </linearGradient>
+
+              <!-- Anatomically shaded warm skin tone (left hand) -->
+              <linearGradient id="chs-hand-l" x1="75" y1="240" x2="145" y2="395" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f8be9f"/>
+                <stop offset="35%" stop-color="#ea9a79"/>
+                <stop offset="75%" stop-color="#d87d5b"/>
+                <stop offset="100%" stop-color="#b85c3d"/>
+              </linearGradient>
+
+              <!-- Anatomically shaded warm skin tone (right hand) -->
+              <linearGradient id="chs-hand-r" x1="435" y1="250" x2="370" y2="405" gradientUnits="userSpaceOnUse">
+                <stop offset="0%" stop-color="#f8be9f"/>
+                <stop offset="35%" stop-color="#ea9a79"/>
+                <stop offset="75%" stop-color="#d87d5b"/>
+                <stop offset="100%" stop-color="#b85c3d"/>
+              </linearGradient>
+
+              <!-- Curled finger dimensional shading -->
+              <linearGradient id="chs-finger-grad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#f8bfa3"/>
+                <stop offset="55%" stop-color="#e48f6e"/>
+                <stop offset="100%" stop-color="#bf6545"/>
+              </linearGradient>
+
+              <!-- Amber rim bounce-light on hands -->
+              <linearGradient id="chs-motion-grad" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0%" stop-color="#ff9975"/>
+                <stop offset="100%" stop-color="#de633d"/>
+              </linearGradient>
+
+              <!-- Golden splash droplet gradient -->
+              <linearGradient id="chs-splash-grad" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0%" stop-color="#ffd08a"/>
+                <stop offset="55%" stop-color="#e79662"/>
+                <stop offset="100%" stop-color="#c46a3f"/>
+              </linearGradient>
+
+              <!-- Soft blur for cast shadows & ambient highlights -->
+              <filter id="chs-soft-blur" x="-20%" y="-20%" width="140%" height="140%">
+                <feGaussianBlur stdDeviation="3.2"/>
+              </filter>
+
+              <!-- Glass body clip paths -->
+              <clipPath id="chs-clip-l">
+                <path d="M161 213 L253 226 L229 385 C228 391 222 394 214 393 L160 385 C152 384 148 379 149 373 Z"/>
+              </clipPath>
+              <clipPath id="chs-clip-r">
+                <path d="M269 233 L361 221 L373 375 C374 381 370 386 362 387 L308 394 C300 395 294 392 293 386 Z"/>
+              </clipPath>
+            </defs>
+
+            <!-- Center-top celebratory clink splash with glossy liquid highlights -->
+            <g stroke="#3d2116" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+              <path d="M263 185 C258 164 258 134 263 123 C268 134 268 164 263 185 Z" fill="url(#chs-splash-grad)"/>
+              <path d="M255 178 C246 168 232 158 228 152 C238 156 248 165 256 174 Z" fill="url(#chs-splash-grad)"/>
+              <path d="M272 177 C280 166 294 156 302 152 C296 162 284 170 274 178 Z" fill="url(#chs-splash-grad)"/>
+            </g>
+            <!-- Specular micro-highlights on splash -->
+            <path d="M262 134 L262 162" stroke="#fff3d6" stroke-width="1.4" stroke-linecap="round" opacity="0.8"/>
+
+            <!-- Small left splash cluster -->
+            <g fill="url(#chs-splash-grad)" stroke="#3d2116" stroke-width="1.9" stroke-linejoin="round">
+              <path d="M84 234 L89 211 L96 226 L88 237 Z"/>
+              <path d="M81 236 L65 231 L77 241 Z"/>
+              <path d="M98 228 L113 224 L100 232 Z"/>
+              <circle cx="64" cy="260" r="3"/>
+            </g>
+
+            <!-- Top-right 3 coral motion bars with subtle specular edge -->
+            <g fill="url(#chs-motion-grad)" stroke="#3d2015" stroke-width="2.4" stroke-linejoin="round">
+              <rect x="364" y="106" width="9.5" height="53" rx="4.5" transform="rotate(4 369 132)"/>
+              <rect x="415" y="116" width="9.5" height="63" rx="4.5" transform="rotate(42 420 147)"/>
+              <rect x="434" y="160" width="9.5" height="53" rx="4.5" transform="rotate(75 439 186)"/>
+            </g>
+
+            <!-- ================= LEFT BEER GLASS ================= -->
+            <g id="chs-left-glass" transform="translate(3, 0)">
+              <!-- Glass interior fill -->
+              <g clip-path="url(#chs-clip-l)">
+                <!-- Creamy foam collar inside glass -->
+                <rect x="135" y="200" width="135" height="68" fill="url(#chs-foam-body)"/>
+                <!-- Warm subsurface shadow right under foam meniscus -->
+                <path d="M140 256 Q178 248 210 258 T265 262 L245 405 L135 395 Z" fill="url(#chs-beer-l)"/>
+                <path d="M142 256 Q178 249 210 259 T262 263" stroke="#fff3cf" stroke-width="2.4" opacity="0.65"/>
+
+                <!-- Optical depth edge darkening (cylindrical curvature) -->
+                <path d="M148 220 L172 223 L161 384 L144 382 Z" fill="#8f3605" opacity="0.34"/>
+                <path d="M242 226 L256 228 L233 386 L220 385 Z" fill="#9c3f06" opacity="0.22"/>
+
+                <!-- Cast shadow from left thumb & fingers onto glass -->
+                <path d="M147 264 L208 262 C214 272 204 288 184 292 L188 334 L145 338 Z" fill="#5e2104" opacity="0.32" filter="url(#chs-soft-blur)"/>
+
+                <!-- Effervescent rising carbonation bubbles -->
+                <g fill="#fff7dd">
+                  <circle cx="195" cy="348" r="2.4" opacity="0.65"/>
+                  <circle cx="198" cy="332" r="1.6" opacity="0.55"/>
+                  <circle cx="187" cy="318" r="2.1" opacity="0.6"/>
+                  <circle cx="206" cy="298" r="2.6" opacity="0.58"/>
+                  <circle cx="201" cy="281" r="1.5" opacity="0.5"/>
+                  <circle cx="215" cy="356" r="1.4" opacity="0.5"/>
+                  <circle cx="177" cy="358" r="1.8" opacity="0.45"/>
+                  <circle cx="212" cy="316" r="1.7" opacity="0.52"/>
+                </g>
+
+                <!-- Curved studio glass specular reflections -->
+                <path d="M220 222 L238 225 L218 384 L200 382 Z" fill="url(#chs-glass-glare)"/>
+                <path d="M238 226 L246 227 L225 385 L217 384 Z" fill="#ffffff" opacity="0.24"/>
+                <path d="M168 220 L174 221 L162 378 L156 377 Z" fill="#ffffff" opacity="0.22"/>
+
+                <!-- Warm amber caustic glow refracting at glass bottom -->
+                <ellipse cx="190" cy="378" rx="34" ry="7" fill="#ffd97a" opacity="0.48" filter="url(#chs-soft-blur)"/>
+              </g>
+
+              <!-- Thick refracting glass base -->
+              <path d="M148 377 C148 383 153 386 161 387 L213 394 C221 395 228 392 229 386 L230 378 C228 384 221 387 213 386 L161 379 C153 378 149 375 148 377 Z" fill="url(#chs-base-glass)" stroke="#231b17" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M158 382 L216 390" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+
+              <!-- Crisp ink outer glass contour -->
+              <path d="M161 213 L149 374 C148 380 153 385 161 386 L214 393 C222 394 228 390 229 384 L253 226" stroke="#231b17" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Dimensional billowy foam crown -->
+              <path d="M158 213 C152 211 151 203 156 199 C161 193 171 192 178 195 C185 190 198 191 206 196 C215 194 226 196 232 201 C242 200 254 205 258 212 C262 219 258 226 251 226 L159 214 Z" fill="url(#chs-foam-top)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <!-- Fluffy foam cloud highlights & underside shading -->
+              <path d="M163 201 C169 196 178 197 183 199 M190 196 C197 194 204 196 209 200 M219 200 C227 199 235 202 241 207" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+              <path d="M162 213 L250 225" stroke="#c3b493" stroke-width="2.6" stroke-linecap="round"/>
+            </g>
+
+            <!-- ================= RIGHT BEER GLASS ================= -->
+            <g id="chs-right-glass" transform="translate(-3, 0)">
+              <!-- Glass interior fill -->
+              <g clip-path="url(#chs-clip-r)">
+                <!-- Creamy foam collar inside glass -->
+                <rect x="260" y="210" width="120" height="68" fill="url(#chs-foam-body)"/>
+                <!-- Backlit golden beer body -->
+                <path d="M262 272 Q305 262 340 264 T385 260 L385 405 L278 405 Z" fill="url(#chs-beer-r)"/>
+                <path d="M265 272 Q305 263 340 265 T380 261" stroke="#fff3cf" stroke-width="2.4" opacity="0.65"/>
+
+                <!-- Optical depth edge darkening -->
+                <path d="M350 226 L369 224 L375 382 L357 384 Z" fill="#8f3605" opacity="0.34"/>
+                <path d="M265 232 L278 231 L298 387 L286 388 Z" fill="#9c3f06" opacity="0.22"/>
+
+                <!-- Cast shadow from right thumb & fingers onto glass -->
+                <path d="M373 272 L314 270 C308 280 318 296 338 300 L334 342 L375 344 Z" fill="#5e2104" opacity="0.32" filter="url(#chs-soft-blur)"/>
+
+                <!-- Effervescent rising carbonation bubbles -->
+                <g fill="#fff7dd">
+                  <circle cx="323" cy="348" r="2.4" opacity="0.65"/>
+                  <circle cx="320" cy="332" r="1.6" opacity="0.55"/>
+                  <circle cx="332" cy="318" r="2.1" opacity="0.6"/>
+                  <circle cx="314" cy="300" r="2.5" opacity="0.58"/>
+                  <circle cx="319" cy="283" r="1.5" opacity="0.5"/>
+                  <circle cx="305" cy="356" r="1.4" opacity="0.5"/>
+                  <circle cx="342" cy="358" r="1.8" opacity="0.45"/>
+                  <circle cx="309" cy="318" r="1.7" opacity="0.52"/>
+                </g>
+
+                <!-- Curved studio glass specular reflections -->
+                <path d="M281 232 L299 230 L318 385 L300 387 Z" fill="url(#chs-glass-glare)"/>
+                <path d="M272 234 L280 233 L299 387 L291 388 Z" fill="#ffffff" opacity="0.24"/>
+                <path d="M344 225 L350 224 L361 378 L355 379 Z" fill="#ffffff" opacity="0.22"/>
+
+                <!-- Warm amber caustic glow refracting at glass bottom -->
+                <ellipse cx="332" cy="380" rx="34" ry="7" fill="#ffd97a" opacity="0.48" filter="url(#chs-soft-blur)"/>
+              </g>
+
+              <!-- Thick refracting glass base -->
+              <path d="M293 386 C294 392 301 396 309 395 L361 388 C369 387 374 383 374 378 L373 370 C372 376 368 380 360 381 L308 388 C300 389 294 386 293 386 Z" fill="url(#chs-base-glass)" stroke="#231b17" stroke-width="3" stroke-linejoin="round"/>
+              <path d="M304 391 L363 383" stroke="#ffffff" stroke-width="1.5" stroke-linecap="round" opacity="0.65"/>
+
+              <!-- Crisp ink outer glass contour -->
+              <path d="M269 233 L293 385 C294 391 300 395 308 394 L361 387 C369 386 374 381 373 375 L361 221" stroke="#231b17" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+              <!-- Dimensional billowy foam crown -->
+              <path d="M270 233 C263 233 260 226 264 220 C268 213 279 209 289 211 C296 206 308 204 317 207 C326 203 338 204 345 209 C353 207 362 210 365 216 C369 221 366 227 360 228 L270 234 Z" fill="url(#chs-foam-top)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <!-- Fluffy foam cloud highlights & underside shading -->
+              <path d="M274 221 C280 215 289 214 295 216 M302 211 C310 208 318 209 324 212 M334 210 C342 209 351 211 356 216" stroke="#ffffff" stroke-width="2.4" stroke-linecap="round" opacity="0.85"/>
+              <path d="M272 232 L359 221" stroke="#c3b493" stroke-width="2.6" stroke-linecap="round"/>
+            </g>
+
+            <!-- ================= LEFT HAND ================= -->
+            <g id="chs-left-hand" transform="translate(3, 0)">
+              <!-- Curled fingers with 3D cylindrical shading & fingernail catchlights -->
+              <path d="M153 297 L180 295 C187 295 190 301 186 307 L153 310 Z" fill="url(#chs-finger-grad)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <path d="M151 310 L175 309 C181 309 183 315 178 320 L150 322 Z" fill="url(#chs-finger-grad)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <path d="M150 322 L169 321 C174 321 176 327 170 331 L148 333 Z" fill="url(#chs-finger-grad)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <!-- Warm amber rim-light & fingertip highlights -->
+              <path d="M174 299 C180 299 183 301 182 304" stroke="#ffe0c2" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+              <path d="M169 313 C174 313 177 315 175 318" stroke="#ffe0c2" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+
+              <!-- Main wrist, palm & thumb wrapping over glass -->
+              <path d="M22 338 L66 308 L95 256 C100 248 110 244 121 244 L156 239 L153 262 L195 255 C206 254 211 264 205 273 C200 280 189 283 176 286 L151 291 L142 323 C136 339 124 352 106 356 L84 358 L41 399 Z" fill="url(#chs-hand-l)" stroke="#231b17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+              <!-- Top directional light highlight along wrist & thumb ridge -->
+              <path d="M30 336 L68 310 L98 259 C103 252 111 249 121 248 L150 244" stroke="#ffd4bd" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+              <path d="M162 263 C176 261 191 259 199 261" stroke="#ffd8c2" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+
+              <!-- Soft anatomical palm core shading -->
+              <path d="M144 294 C138 318 122 342 96 351 L78 353 L43 391 L28 345 C52 336 88 338 110 330 C128 322 138 308 144 294 Z" fill="#a84b2e" opacity="0.28"/>
+
+              <!-- Thumb crease & palm contour lines -->
+              <path d="M132 265 C144 267 162 264 178 260" stroke="#231b17" stroke-width="3.8" stroke-linecap="round"/>
+              <path d="M148 292 C143 310 130 328 110 334" stroke="#231b17" stroke-width="3.8" stroke-linecap="round"/>
+            </g>
+
+            <!-- ================= RIGHT HAND ================= -->
+            <g id="chs-right-hand" transform="translate(-3, 0)">
+              <!-- Curled fingers with 3D cylindrical shading -->
+              <path d="M368 302 L341 301 C334 301 331 307 336 313 L369 315 Z" fill="url(#chs-finger-grad)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <path d="M370 315 L346 314 C340 314 338 320 343 325 L371 327 Z" fill="url(#chs-finger-grad)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <path d="M371 327 L352 327 C347 327 345 332 351 337 L373 338 Z" fill="url(#chs-finger-grad)" stroke="#231b17" stroke-width="3.6" stroke-linejoin="round"/>
+              <!-- Warm amber rim-light & fingertip highlights -->
+              <path d="M346 305 C340 305 337 307 339 310" stroke="#ffe0c2" stroke-width="1.8" stroke-linecap="round" opacity="0.8"/>
+              <path d="M351 318 C346 318 344 320 346 323" stroke="#ffe0c2" stroke-width="1.6" stroke-linecap="round" opacity="0.75"/>
+
+              <!-- Main wrist, palm & thumb wrapping over glass -->
+              <path d="M490 348 L448 318 L420 269 C415 261 405 258 394 258 L364 252 L367 273 L328 266 C317 265 312 275 318 284 C323 291 334 294 347 297 L370 302 L378 334 C384 350 396 362 414 365 L436 367 L474 405 Z" fill="url(#chs-hand-r)" stroke="#231b17" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+
+              <!-- Top directional light highlight along wrist & thumb ridge -->
+              <path d="M482 346 L445 320 L417 272 C412 265 404 262 394 262 L370 257" stroke="#ffd4bd" stroke-width="3" stroke-linecap="round" opacity="0.65"/>
+              <path d="M358 274 C344 272 331 270 323 272" stroke="#ffd8c2" stroke-width="2.6" stroke-linecap="round" opacity="0.72"/>
+
+              <!-- Soft anatomical palm core shading -->
+              <path d="M376 305 C382 329 398 352 424 360 L441 362 L472 397 L484 354 C462 345 430 347 408 339 C391 331 382 318 376 305 Z" fill="#a84b2e" opacity="0.28"/>
+
+              <!-- Thumb crease & palm contour lines -->
+              <path d="M388 276 C376 278 358 275 343 271" stroke="#231b17" stroke-width="3.8" stroke-linecap="round"/>
+              <path d="M372 303 C377 321 390 338 410 344" stroke="#231b17" stroke-width="3.8" stroke-linecap="round"/>
+            </g>
+          </svg>

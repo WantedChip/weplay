@@ -116,7 +116,7 @@ export function JoinTableStep({
                 onFocus={() => setFocused(true)}
                 onBlur={() => setFocused(false)}
                 onChange={(e) => onPinChange(e.target.value.replace(/\D/g, '').slice(0, 4))}
-                className="absolute inset-0 z-10 h-full w-full cursor-pointer opacity-0"
+                className="absolute inset-0 z-10 h-full w-full cursor-pointer bg-transparent text-transparent caret-transparent selection:bg-transparent focus:outline-none"
               />
 
               {[0, 1, 2, 3].map((idx) => {

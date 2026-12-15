@@ -376,7 +376,7 @@ export function DemoShowcasePage({ onNavigate }: DemoShowcasePageProps) {
               </div>
             </div>
             <div className="shrink-0 sm:hidden">
-              <ThemeToggle />
+              <ThemeToggle variant="compact" />
             </div>
           </div>
 

@@ -38,6 +38,30 @@ import { LyricsDrawer } from '../components/LyricsDrawer';
 import { TableBillDrawer } from '../components/TableBillDrawer';
 import { AuxWarBattleWidget } from '../components/AuxWarBattleWidget';
 import { VibeCardModal } from '../components/VibeCardModal';
+import {
+  GuestOnboardingFlow,
+  type OnboardingStage,
+} from '../components/onboarding/GuestOnboardingFlow';
+
+const ONBOARDING_SEEN_KEY = 'weplay_guest_onboarding_seen';
+
+function hasSeenOnboarding(): boolean {
+  if (typeof window === 'undefined') return false;
+  try {
+    return window.localStorage.getItem(ONBOARDING_SEEN_KEY) === '1';
+  } catch {
+    return false;
+  }
+}
+
+function markOnboardingSeen(): void {
+  if (typeof window === 'undefined') return;
+  try {
+    window.localStorage.setItem(ONBOARDING_SEEN_KEY, '1');
+  } catch {
+    // Ignore storage errors
+  }
+}
 
 interface GuestTablePageProps {
   venueSlug: string;
@@ -66,6 +90,7 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
   const isOnline = useOnlineStatus();
 
   const role = useRoomStore((s) => s.role);
+  const guestTableCode = useRoomStore((s) => s.guestTableCode);
   const sessionState = useRoomStore((s) => s.sessionState);
   const nowPlaying = useRoomStore((s) => s.nowPlaying);
   const queue = useRoomStore((s) => s.queue);
@@ -96,10 +121,15 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
   const [catalogSource, setCatalogSource] = useState<'network' | 'cache'>('network');
   const [catalogLoading, setCatalogLoading] = useState(true);
 
-  // PIN gate state
+  // PIN gate & onboarding state
   const [pin, setPin] = useState('');
   const [pinError, setPinError] = useState<string | null>(null);
   const [joining, setJoining] = useState(false);
+  const [onboardingStage, setOnboardingStage] = useState<OnboardingStage>(() =>
+    hasSeenOnboarding() ? 'join' : 'intro'
+  );
+  const [justJoinedOnboarding, setJustJoinedOnboarding] = useState(false);
+  const [previewRoomOnly, setPreviewRoomOnly] = useState(false);
 
   // Catalog search & mobile navigation
   const [searchQuery, setSearchQuery] = useState('');
@@ -114,6 +144,10 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
     role === 'guest' &&
     sessionState !== null &&
     sessionState.tableCode.toUpperCase() === normalizedCode;
+  const isRestoringGuestSession =
+    role === 'guest' &&
+    guestTableCode?.toUpperCase() === normalizedCode &&
+    sessionState === null;
 
   // Connect room (auto-restore stored guest session for this table if present)
   useEffect(() => {
@@ -213,7 +247,11 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
         return;
       }
 
+      markOnboardingSeen();
       setPin('');
+      setPreviewRoomOnly(false);
+      setJustJoinedOnboarding(true);
+      setOnboardingStage('ready');
       connectRoom({
         venueSlug,
         role: 'guest',
@@ -289,6 +327,46 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
   const progressPct = nowPlaying
     ? Math.max(0, Math.min(100, (elapsedMs / Math.max(1, nowPlaying.durationMs)) * 100))
     : 0;
+
+  const showOnboardingFlow =
+    (!isSeatedHere && !isRestoringGuestSession && !previewRoomOnly) || justJoinedOnboarding;
+
+  if (showOnboardingFlow) {
+    return (
+      <GuestOnboardingFlow
+        stage={justJoinedOnboarding ? 'ready' : onboardingStage}
+        onStageChange={(next) => {
+          if (next !== 'intro') {
+            markOnboardingSeen();
+          }
+          setOnboardingStage(next);
+        }}
+        venueName={bootstrap?.venue.name ?? 'The Brew Room'}
+        venueCity={bootstrap?.venue.city ?? 'Andheri, Mumbai'}
+        tableCode={normalizedCode}
+        pin={pin}
+        onPinChange={(nextPin) => {
+          setPin(nextPin);
+          if (pinError) setPinError(null);
+        }}
+        pinError={pinError}
+        joining={joining}
+        onJoinSubmit={handleJoinTable}
+        freeQuotaPerHour={config?.freeQuotaPerHour ?? QUOTA_DEFAULTS.FREE_QUOTA_PER_HOUR}
+        secondaryJoinLabel="Preview live room without PIN"
+        onSecondaryJoinAction={() => {
+          markOnboardingSeen();
+          setPreviewRoomOnly(true);
+        }}
+        onBackFromReady={() => setJustJoinedOnboarding(false)}
+        onExploreMusic={() => {
+          markOnboardingSeen();
+          setJustJoinedOnboarding(false);
+          setPreviewRoomOnly(false);
+        }}
+      />
+    );
+  }
 
   return (
     <div className="min-h-screen bg-[var(--wp-bg-canvas)] pb-20 text-[var(--wp-text-primary)] transition-colors duration-200 md:pb-10">
@@ -368,7 +446,7 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
               </span>
             </button>
             <PWAInstallButton compact />
-            <ThemeToggle />
+            <ThemeToggle variant="compact" />
           </div>
         </div>
       </header>
@@ -482,6 +560,16 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
                   className="inline-flex min-h-[44px] items-center justify-center rounded-xl bg-[var(--wp-accent)] px-5 py-2.5 text-sm font-semibold text-[var(--wp-accent-ink)] transition-colors hover:bg-[var(--wp-accent-hover)] disabled:opacity-60 whitespace-nowrap shrink-0 cursor-pointer"
                 >
                   {joining ? 'Joining…' : `Unlock ${normalizedCode}`}
+                </button>
+                <button
+                  type="button"
+                  onClick={() => {
+                    setPreviewRoomOnly(false);
+                    setOnboardingStage('join');
+                  }}
+                  className="inline-flex min-h-[44px] items-center justify-center rounded-xl border border-[var(--wp-border-strong)] px-3 py-2 text-xs font-semibold text-[var(--wp-text-secondary)] hover:bg-[var(--wp-bg-subtle)] hover:text-[var(--wp-text-primary)] whitespace-nowrap shrink-0 cursor-pointer"
+                >
+                  Guide
                 </button>
               </form>
             </div>
@@ -717,7 +805,47 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
                   {queue.map((item, idx) => {
                     const isPriority = item.tier === 'PRIORITY';
                     const isUpvoted = upvotedItemIds.includes(item.id);
-                    return (
+                    const showOnboardingFlow =
+    (!isSeatedHere && !isRestoringGuestSession && !previewRoomOnly) || justJoinedOnboarding;
+
+  if (showOnboardingFlow) {
+    return (
+      <GuestOnboardingFlow
+        stage={justJoinedOnboarding ? 'ready' : onboardingStage}
+        onStageChange={(next) => {
+          if (next !== 'intro') {
+            markOnboardingSeen();
+          }
+          setOnboardingStage(next);
+        }}
+        venueName={bootstrap?.venue.name ?? 'The Brew Room'}
+        venueCity={bootstrap?.venue.city ?? 'Andheri, Mumbai'}
+        tableCode={normalizedCode}
+        pin={pin}
+        onPinChange={(nextPin) => {
+          setPin(nextPin);
+          if (pinError) setPinError(null);
+        }}
+        pinError={pinError}
+        joining={joining}
+        onJoinSubmit={handleJoinTable}
+        freeQuotaPerHour={config?.freeQuotaPerHour ?? QUOTA_DEFAULTS.FREE_QUOTA_PER_HOUR}
+        secondaryJoinLabel="Preview live room without PIN"
+        onSecondaryJoinAction={() => {
+          markOnboardingSeen();
+          setPreviewRoomOnly(true);
+        }}
+        onBackFromReady={() => setJustJoinedOnboarding(false)}
+        onExploreMusic={() => {
+          markOnboardingSeen();
+          setJustJoinedOnboarding(false);
+          setPreviewRoomOnly(false);
+        }}
+      />
+    );
+  }
+
+  return (
                       <li
                         key={item.id}
                         className="flex flex-wrap items-center justify-between gap-2 py-3"
@@ -838,7 +966,47 @@ export function GuestTablePage({ venueSlug, tableCode, onNavigateHome }: GuestTa
             >
               {vibes.map((vibe) => {
                 const selected = activeVibe === vibe;
-                return (
+                const showOnboardingFlow =
+    (!isSeatedHere && !isRestoringGuestSession && !previewRoomOnly) || justJoinedOnboarding;
+
+  if (showOnboardingFlow) {
+    return (
+      <GuestOnboardingFlow
+        stage={justJoinedOnboarding ? 'ready' : onboardingStage}
+        onStageChange={(next) => {
+          if (next !== 'intro') {
+            markOnboardingSeen();
+          }
+          setOnboardingStage(next);
+        }}
+        venueName={bootstrap?.venue.name ?? 'The Brew Room'}
+        venueCity={bootstrap?.venue.city ?? 'Andheri, Mumbai'}
+        tableCode={normalizedCode}
+        pin={pin}
+        onPinChange={(nextPin) => {
+          setPin(nextPin);
+          if (pinError) setPinError(null);
+        }}
+        pinError={pinError}
+        joining={joining}
+        onJoinSubmit={handleJoinTable}
+        freeQuotaPerHour={config?.freeQuotaPerHour ?? QUOTA_DEFAULTS.FREE_QUOTA_PER_HOUR}
+        secondaryJoinLabel="Preview live room without PIN"
+        onSecondaryJoinAction={() => {
+          markOnboardingSeen();
+          setPreviewRoomOnly(true);
+        }}
+        onBackFromReady={() => setJustJoinedOnboarding(false)}
+        onExploreMusic={() => {
+          markOnboardingSeen();
+          setJustJoinedOnboarding(false);
+          setPreviewRoomOnly(false);
+        }}
+      />
+    );
+  }
+
+  return (
                   <button
                     key={vibe}
                     type="button"

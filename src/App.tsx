@@ -19,9 +19,11 @@ import { GuestTablePage } from './routes/GuestTablePage';
 import { AdminConsolePage } from './routes/AdminConsolePage';
 import { TvScreenPage } from './routes/TvScreenPage';
 import { DemoShowcasePage } from './routes/DemoShowcasePage';
+import { OnboardingPage } from './routes/OnboardingPage';
 
 const VENUE_SLUG = 'the-brew-room';
 const DEMO_ROUTE_PATTERN = /^\/demo\/?$/;
+const ONBOARDING_ROUTE_PATTERN = /^\/(?:onboarding|get-started)\/?$/;
 const HOST_ROUTE_PATTERN = /^\/host\/([a-z0-9][a-z0-9-]{0,62})\/?$/;
 const ADMIN_ROUTE_PATTERN = /^\/admin\/([a-z0-9][a-z0-9-]{0,62})\/?$/;
 const SCREEN_ROUTE_PATTERN = /^\/(?:screen|tv)\/([a-z0-9][a-z0-9-]{0,62})\/?$/;
@@ -46,6 +48,10 @@ export default function App() {
 
   if (DEMO_ROUTE_PATTERN.test(pathname)) {
     return <DemoShowcasePage onNavigate={navigateTo} />;
+  }
+
+  if (ONBOARDING_ROUTE_PATTERN.test(pathname)) {
+    return <OnboardingPage venueSlug={VENUE_SLUG} onNavigate={navigateTo} />;
   }
 
   const guestMatch = GUEST_TABLE_ROUTE_PATTERN.exec(pathname);
@@ -165,6 +171,16 @@ function VenueHomePage({ onNavigate }: { onNavigate: (path: string) => void }) {
               <span>Live Demo</span>
             </a>
             <a
+              href="/onboarding"
+              onClick={(e) => {
+                e.preventDefault();
+                onNavigate('/onboarding');
+              }}
+              className="transition-colors hover:text-[var(--wp-text-primary)] whitespace-nowrap shrink-0"
+            >
+              Onboarding
+            </a>
+            <a
               href={`/${VENUE_SLUG}/t/T1`}
               onClick={(e) => {
                 e.preventDefault();
@@ -282,6 +298,15 @@ function VenueHomePage({ onNavigate }: { onNavigate: (path: string) => void }) {
                     <span>Host Deck</span>
                   </button>
                 </div>
+
+                <button
+                  type="button"
+                  onClick={() => onNavigate('/onboarding')}
+                  className="inline-flex min-h-[40px] w-full items-center justify-center gap-2 rounded-xl border border-[var(--wp-border)] bg-[var(--wp-bg-subtle)]/60 px-4 py-2 text-xs font-semibold text-[var(--wp-text-primary)] transition-colors hover:bg-[var(--wp-bg-subtle)] cursor-pointer"
+                >
+                  <Smartphone className="h-3.5 w-3.5 shrink-0 text-[var(--wp-accent)]" aria-hidden="true" />
+                  <span>Preview Guest Onboarding &amp; Getting Started Flow</span>
+                </button>
               </div>
             </div>
 

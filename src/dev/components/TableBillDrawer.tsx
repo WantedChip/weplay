@@ -1,6 +1,6 @@
 import { AlertTriangle, LogOut, Receipt, RotateCcw, ShieldCheck, X } from 'lucide-react';
-import { formatPaiseToRupees, QUOTA_DEFAULTS } from '../shared/constants';
-import { useRoomStore } from '../stores/roomStore';
+import { formatPaiseToRupees, QUOTA_DEFAULTS } from '../../shared/constants';
+import { useRoomStore } from '../../stores/roomStore';
 
 interface TableBillDrawerProps {
   open: boolean;

@@ -16,8 +16,8 @@ import {
   Trash2,
   Unlink,
 } from 'lucide-react';
-import type { HostPlaybackStatus, RoomConfig } from '../shared/types';
-import { useRoomStore } from '../stores/roomStore';
+import type { HostPlaybackStatus, RoomConfig } from '../../shared/types';
+import { useRoomStore } from '../../stores/roomStore';
 
 export interface CuratedPlaylistRow {
   id: string;

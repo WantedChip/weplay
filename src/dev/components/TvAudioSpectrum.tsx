@@ -1,11 +1,11 @@
 import { useEffect, useMemo, useRef } from 'react';
-import type { HostPlaybackStatus, QueueItem } from '../shared/types';
+import type { HostPlaybackStatus, QueueItem } from '../../shared/types';
 import {
   computeTrackSpectrumFrame,
   resolveTvTrackProfile,
   smoothSpectrumLevels,
   updatePeakHolds,
-} from '../shared/audioSpectrum';
+} from '../../shared/audioSpectrum';
 
 interface TvAudioSpectrumProps {
   nowPlaying: QueueItem | null;

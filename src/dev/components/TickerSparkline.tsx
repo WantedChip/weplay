@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { ArrowDownRight, ArrowUpRight, Zap } from 'lucide-react';
-import { formatPaiseToRupees } from '../shared/constants';
-import { getEffectivePrice, isMarketCrashActive } from '../shared/pricing';
-import type { TickerSnapshot } from '../shared/types';
+import { formatPaiseToRupees } from '../../shared/constants';
+import { getEffectivePrice, isMarketCrashActive } from '../../shared/pricing';
+import type { TickerSnapshot } from '../../shared/types';
 
 interface TickerSparklineProps {
   ticker: TickerSnapshot | null;

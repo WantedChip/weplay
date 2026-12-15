@@ -11,10 +11,10 @@ import {
   Trash2,
   Zap,
 } from 'lucide-react';
-import { formatPaiseToRupees } from '../shared/constants';
-import { isMarketCrashActive } from '../shared/pricing';
-import type { AdminUser, BlocklistEntry, HostPlaybackStatus, RoomConfig, TableSession } from '../shared/types';
-import { useRoomStore } from '../stores/roomStore';
+import { formatPaiseToRupees } from '../../shared/constants';
+import { isMarketCrashActive } from '../../shared/pricing';
+import type { AdminUser, BlocklistEntry, HostPlaybackStatus, RoomConfig, TableSession } from '../../shared/types';
+import { useRoomStore } from '../../stores/roomStore';
 import {
   VibeControlPanel,
   type CuratedPlaylistRow,

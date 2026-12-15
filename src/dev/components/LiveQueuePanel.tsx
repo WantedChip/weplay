@@ -1,8 +1,8 @@
 import { useEffect, useState } from 'react';
 import { Ban, Flame, Lock, SkipForward, ThumbsUp, Trash2, Unlock, X, Zap } from 'lucide-react';
-import { formatPaiseToRupees } from '../shared/constants';
-import { computeMinOutbid, getEffectivePrice, isMarketCrashActive } from '../shared/pricing';
-import { useRoomStore } from '../stores/roomStore';
+import { formatPaiseToRupees } from '../../shared/constants';
+import { computeMinOutbid, getEffectivePrice, isMarketCrashActive } from '../../shared/pricing';
+import { useRoomStore } from '../../stores/roomStore';
 import { AuxWarBattleWidget } from './AuxWarBattleWidget';
 
 interface LiveQueuePanelProps {

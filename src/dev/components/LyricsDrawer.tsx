@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Mic2, Music2, X } from 'lucide-react';
-import { getActiveLyricIndex, resolveTrackLyrics, type SyncedLyricLine } from '../shared/lyrics';
-import { useRoomStore } from '../stores/roomStore';
+import { getActiveLyricIndex, resolveTrackLyrics, type SyncedLyricLine } from '../../shared/lyrics';
+import { useRoomStore } from '../../stores/roomStore';
 
 interface LyricsDrawerProps {
   open: boolean;

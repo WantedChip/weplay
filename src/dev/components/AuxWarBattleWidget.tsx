@@ -5,11 +5,11 @@ import {
   AUX_WAR_ALERT_DURATION_MS,
   computeAuctionDeadlineMs,
   computeCountdownState,
-} from '../shared/auxTimer';
-import { formatPaiseToRupees } from '../shared/constants';
-import { computeMinOutbid, getEffectivePrice } from '../shared/pricing';
-import type { QueueItem } from '../shared/types';
-import { useRoomStore } from '../stores/roomStore';
+} from '../../shared/auxTimer';
+import { formatPaiseToRupees } from '../../shared/constants';
+import { computeMinOutbid, getEffectivePrice } from '../../shared/pricing';
+import type { QueueItem } from '../../shared/types';
+import { useRoomStore } from '../../stores/roomStore';
 import { AuxWarCountdown, useSmoothNow } from './AuxWarCountdown';
 
 export interface AuxWarBattleWidgetProps {

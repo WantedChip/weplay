@@ -18,21 +18,21 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import { formatPaiseToRupees, QUOTA_DEFAULTS } from '../shared/constants';
-import { fuzzySearchTracks } from '../shared/fuzzySearch';
-import { getEffectivePrice, isMarketCrashActive } from '../shared/pricing';
-import type { Track } from '../shared/types';
+import { formatPaiseToRupees, QUOTA_DEFAULTS } from '../../shared/constants';
+import { fuzzySearchTracks } from '../../shared/fuzzySearch';
+import { getEffectivePrice, isMarketCrashActive } from '../../shared/pricing';
+import type { Track } from '../../shared/types';
 import {
   loadCachedCatalog,
   syncVenueCatalog,
   type VenueBootstrapData,
-} from '../lib/catalogCache';
-import { useOnlineStatus } from '../lib/useOnlineStatus';
-import { loadGuestSession, useRoomStore } from '../stores/roomStore';
-import { ThemeToggle } from '../components/ThemeToggle';
-import { VinylDiscMark } from '../components/VinylDiscMark';
-import { PWAInstallButton } from '../components/PWAInstallButton';
-import { ConnectionBanner } from '../components/ConnectionBanner';
+} from '../../lib/catalogCache';
+import { useOnlineStatus } from '../../lib/useOnlineStatus';
+import { loadGuestSession, useRoomStore } from '../../stores/roomStore';
+import { ThemeToggle } from '../../components/ThemeToggle';
+import { VinylDiscMark } from '../../components/VinylDiscMark';
+import { PWAInstallButton } from '../../components/PWAInstallButton';
+import { ConnectionBanner } from '../../components/ConnectionBanner';
 import { PriceLockModal } from '../components/PriceLockModal';
 import { LyricsDrawer } from '../components/LyricsDrawer';
 import { TableBillDrawer } from '../components/TableBillDrawer';
@@ -41,7 +41,7 @@ import { VibeCardModal } from '../components/VibeCardModal';
 import {
   GuestOnboardingFlow,
   type OnboardingStage,
-} from '../components/onboarding/GuestOnboardingFlow';
+} from '../../components/onboarding/GuestOnboardingFlow';
 
 const ONBOARDING_SEEN_KEY = 'weplay_guest_onboarding_seen';
 

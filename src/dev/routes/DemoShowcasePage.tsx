@@ -27,14 +27,14 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import { AUX_WAR_ALERT_DURATION_MS } from '../shared/auxTimer';
-import { formatPaiseToRupees } from '../shared/constants';
-import { fuzzySearchTracks } from '../shared/fuzzySearch';
-import { getEffectivePrice, isMarketCrashActive } from '../shared/pricing';
-import type { RoomConfig, Track } from '../shared/types';
-import { useRoomStore } from '../stores/roomStore';
-import { ThemeToggle } from '../components/ThemeToggle';
-import { VinylDiscMark } from '../components/VinylDiscMark';
+import { AUX_WAR_ALERT_DURATION_MS } from '../../shared/auxTimer';
+import { formatPaiseToRupees } from '../../shared/constants';
+import { fuzzySearchTracks } from '../../shared/fuzzySearch';
+import { getEffectivePrice, isMarketCrashActive } from '../../shared/pricing';
+import type { RoomConfig, Track } from '../../shared/types';
+import { useRoomStore } from '../../stores/roomStore';
+import { ThemeToggle } from '../../components/ThemeToggle';
+import { VinylDiscMark } from '../../components/VinylDiscMark';
 import { PriceLockModal } from '../components/PriceLockModal';
 import { AuxWarBattleWidget } from '../components/AuxWarBattleWidget';
 import { AuxWarCountdown } from '../components/AuxWarCountdown';

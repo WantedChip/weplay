@@ -1,6 +1,6 @@
 import { useEffect, useState, type FormEvent } from 'react';
 import { KeyRound, LogOut, Users } from 'lucide-react';
-import { useRoomStore } from '../stores/roomStore';
+import { useRoomStore } from '../../stores/roomStore';
 
 interface PublicOpenTable {
   tableCode: string;

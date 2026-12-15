@@ -1,6 +1,6 @@
 import { AlertTriangle, ReceiptText } from 'lucide-react';
-import { formatPaiseToRupees, QUOTA_DEFAULTS } from '../shared/constants';
-import { useRoomStore } from '../stores/roomStore';
+import { formatPaiseToRupees, QUOTA_DEFAULTS } from '../../shared/constants';
+import { useRoomStore } from '../../stores/roomStore';
 
 function formatTime(ms: number): string {
   return new Date(ms).toLocaleTimeString([], { hour: '2-digit', minute: '2-digit' });

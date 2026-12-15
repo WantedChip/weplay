@@ -14,23 +14,23 @@ import {
   VolumeX,
   Waves,
 } from 'lucide-react';
-import { formatPaiseToRupees } from '../shared/constants';
-import type { Track } from '../shared/types';
-import { useRoomStore } from '../stores/roomStore';
-import { ThemeToggle } from '../components/ThemeToggle';
-import { VinylDiscMark } from '../components/VinylDiscMark';
+import { formatPaiseToRupees } from '../../shared/constants';
+import type { Track } from '../../shared/types';
+import { useRoomStore } from '../../stores/roomStore';
+import { ThemeToggle } from '../../components/ThemeToggle';
+import { VinylDiscMark } from '../../components/VinylDiscMark';
 import {
   SimulatedVenueAudio,
   loadSpotifyWebPlaybackSdk,
   startSpotifyDevicePlayback,
   type SpotifyPlayerInstance,
-} from '../lib/hostAudioEngine';
+} from '../../lib/hostAudioEngine';
 import {
   ALL_SOUNDSCAPE_IDS,
   SOUNDSCAPE_PRESETS,
   type ResolvedTrackAudioProfile,
   type SoundscapeOverride,
-} from '../lib/simAudioProfiles';
+} from '../../lib/simAudioProfiles';
 
 interface HostPlayerPageProps {
   venueSlug: string;

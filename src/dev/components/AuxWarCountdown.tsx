@@ -6,7 +6,7 @@ import {
   computeRingDashOffset,
   type AuxCountdownMode,
   type AuxUrgencyLevel,
-} from '../shared/auxTimer';
+} from '../../shared/auxTimer';
 
 /**
  * Smooth requestAnimationFrame clock hook throttled to ~50ms (20fps)

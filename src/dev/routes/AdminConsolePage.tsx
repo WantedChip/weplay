@@ -29,7 +29,7 @@ import {
   X,
   Zap,
 } from 'lucide-react';
-import { formatPaiseToRupees } from '../shared/constants';
+import { formatPaiseToRupees } from '../../shared/constants';
 import type {
   AdminUser,
   ApprovedDedicationItem,
@@ -40,12 +40,12 @@ import type {
   PromoBanner,
   RoomConfig,
   TableSession,
-} from '../shared/types';
-import { useRoomStore } from '../stores/roomStore';
-import { ThemeToggle } from '../components/ThemeToggle';
-import { VinylDiscMark } from '../components/VinylDiscMark';
-import { PWAInstallButton } from '../components/PWAInstallButton';
-import { ConnectionBanner } from '../components/ConnectionBanner';
+} from '../../shared/types';
+import { useRoomStore } from '../../stores/roomStore';
+import { ThemeToggle } from '../../components/ThemeToggle';
+import { VinylDiscMark } from '../../components/VinylDiscMark';
+import { PWAInstallButton } from '../../components/PWAInstallButton';
+import { ConnectionBanner } from '../../components/ConnectionBanner';
 import { TickerSparkline } from '../components/TickerSparkline';
 import {
   VibeControlPanel,

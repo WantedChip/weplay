@@ -1,10 +1,10 @@
 import { useMemo, useState } from 'react';
 import { Plus, Search, Zap } from 'lucide-react';
-import { formatPaiseToRupees } from '../shared/constants';
-import { fuzzySearchTracks } from '../shared/fuzzySearch';
-import { getEffectivePrice } from '../shared/pricing';
-import type { Track } from '../shared/types';
-import { useRoomStore } from '../stores/roomStore';
+import { formatPaiseToRupees } from '../../shared/constants';
+import { fuzzySearchTracks } from '../../shared/fuzzySearch';
+import { getEffectivePrice } from '../../shared/pricing';
+import type { Track } from '../../shared/types';
+import { useRoomStore } from '../../stores/roomStore';
 
 interface CatalogPreviewProps {
   playlistName: string;

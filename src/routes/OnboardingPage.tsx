@@ -1,5 +1,4 @@
 import { useEffect, useState, type FormEvent } from 'react';
-import { ArrowLeft } from 'lucide-react';
 import { QUOTA_DEFAULTS } from '../shared/constants';
 import { saveGuestSession } from '../stores/roomStore';
 import {
@@ -130,14 +129,13 @@ export function OnboardingPage({
 
   return (
     <div className="relative">
-      <div className="fixed top-4 left-4 z-40 hidden sm:block">
+      <div className="fixed top-4 right-4 z-40 hidden sm:block">
         <button
           type="button"
-          onClick={() => onNavigate('/')}
-          className="inline-flex min-h-[38px] items-center gap-1.5 rounded-xl border border-[var(--wp-border-strong)] bg-[var(--wp-bg-surface)] px-3 py-1.5 text-xs font-semibold text-[var(--wp-text-primary)] shadow-xs transition-colors hover:bg-[var(--wp-bg-subtle)] cursor-pointer"
+          onClick={() => onNavigate('/dev')}
+          className="inline-flex min-h-[36px] items-center gap-1.5 rounded-xl border border-[var(--wp-border-strong)] bg-[var(--wp-bg-surface)] px-3 py-1.5 font-mono text-xs font-semibold text-[var(--wp-text-secondary)] shadow-xs transition-colors hover:bg-[var(--wp-bg-subtle)] hover:text-[var(--wp-text-primary)] cursor-pointer"
         >
-          <ArrowLeft className="h-3.5 w-3.5" aria-hidden="true" />
-          <span>Venue Hub</span>
+          <span>/dev workbench</span>
         </button>
       </div>
 

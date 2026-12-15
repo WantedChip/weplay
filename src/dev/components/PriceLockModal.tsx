@@ -1,10 +1,10 @@
 import { useEffect, useState } from 'react';
 import { motion, useReducedMotion } from 'motion/react';
 import { Flame, Megaphone, RefreshCw, ShieldAlert, X, Zap } from 'lucide-react';
-import { computeCountdownState } from '../shared/auxTimer';
-import { formatPaiseToRupees, PRICING_DEFAULTS, QUOTA_DEFAULTS } from '../shared/constants';
-import { validateDedicationMessage } from '../shared/profanity';
-import { useRoomStore } from '../stores/roomStore';
+import { computeCountdownState } from '../../shared/auxTimer';
+import { formatPaiseToRupees, PRICING_DEFAULTS, QUOTA_DEFAULTS } from '../../shared/constants';
+import { validateDedicationMessage } from '../../shared/profanity';
+import { useRoomStore } from '../../stores/roomStore';
 import { AuxWarCountdown, useSmoothNow } from './AuxWarCountdown';
 
 export function PriceLockModal() {

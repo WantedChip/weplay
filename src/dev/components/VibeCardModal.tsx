@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState } from 'react';
 import { Download, Share2, Sparkles, X } from 'lucide-react';
-import type { VibeCardData } from '../shared/vibeCard';
-import { renderVibeCardCanvas } from '../lib/vibeCardCanvas';
+import type { VibeCardData } from '../../shared/vibeCard';
+import { renderVibeCardCanvas } from '../../lib/vibeCardCanvas';
 
 interface VibeCardModalProps {
   open: boolean;

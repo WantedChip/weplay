@@ -10,14 +10,14 @@ import {
   SkipForward,
   Zap,
 } from 'lucide-react';
-import { formatPaiseToRupees } from '../shared/constants';
-import { getEffectivePrice, isMarketCrashActive } from '../shared/pricing';
-import { useRoomStore } from '../stores/roomStore';
-import { VinylDiscMark } from '../components/VinylDiscMark';
+import { formatPaiseToRupees } from '../../shared/constants';
+import { getEffectivePrice, isMarketCrashActive } from '../../shared/pricing';
+import { useRoomStore } from '../../stores/roomStore';
+import { VinylDiscMark } from '../../components/VinylDiscMark';
 import { AuxWarCountdown } from '../components/AuxWarCountdown';
 import { AuxWarBattleWidget } from '../components/AuxWarBattleWidget';
 import { TvAudioSpectrum } from '../components/TvAudioSpectrum';
-import { AUX_WAR_ALERT_DURATION_MS } from '../shared/auxTimer';
+import { AUX_WAR_ALERT_DURATION_MS } from '../../shared/auxTimer';
 
 interface TvScreenPageProps {
   venueSlug: string;

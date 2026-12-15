@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react';
 import QRCode from 'qrcode';
 import { Printer, QrCode, X } from 'lucide-react';
-import { VinylDiscMark } from './VinylDiscMark';
+import { VinylDiscMark } from '../../components/VinylDiscMark';
 
 export interface PrintableTableInfo {
   tableCode: string;

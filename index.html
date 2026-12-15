@@ -3,6 +3,19 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="color-scheme" content="light dark" />
+    <script>
+      try {
+        var m = localStorage.getItem('weplay_theme_mode');
+        var meta = document.querySelector('meta[name="color-scheme"]');
+        var isDark = m === 'dark' || (m !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        if (meta) {
+          meta.setAttribute('content', m === 'light' || m === 'dark' ? m : 'light dark');
+        }
+        document.documentElement.classList.toggle('dark', isDark);
+        document.documentElement.style.colorScheme = m === 'light' || m === 'dark' ? m : (isDark ? 'dark' : 'light');
+      } catch (e) {}
+    </script>
     <title>WePlay — The Social Jukebox</title>
     <meta name="description" content="The Social Jukebox — QR-activated interactive venue jukebox with Music Stock Exchange dynamic pricing, Aux Wars bidding, live table billing, and big-screen TV sync." />
     <meta name="theme-color" content="#E94F37" />
